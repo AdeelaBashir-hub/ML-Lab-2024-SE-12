@@ -1,0 +1,9 @@
+{
+  "test_mae_lakh": 1.219,
+  "test_rmse_lakh": 1.8,
+  "test_r2": 0.901,
+  "lab06_test_mae_lakh": 1.243,
+  "lab06_test_r2": 0.897,
+  "n_train": 3062,
+  "n_test": 766
+}
