@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/(options|health|predict|docs|redoc|openapi.json)", "destination": "/api/index" }
+  ],
+  "functions": {
+    "api/index.py": { "includeFiles": "{backend,saved-model}/**" }
+  }
+}
