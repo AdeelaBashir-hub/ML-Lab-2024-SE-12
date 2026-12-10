@@ -1,0 +1,47 @@
+{
+  "model_name": "used-car-price-linear-regression",
+  "task": "Predict used-car price in lakh PKR (Lab 06 model + condition and city)",
+  "saved_on": "2026-12-10",
+  "source_data": "pakistan_used_cars_clean.csv",
+  "rows_used": 3828,
+  "features_in_order": [
+    "Age",
+    "KM_k",
+    "CNG",
+    "New",
+    "Model",
+    "City"
+  ],
+  "how_it_was_made": [
+    "filter 6 popular cars, Cash ads, 2005-2018, Petrol/CNG, price 1-40 lakh, 1,000-300,000 km",
+    "Age + KM_k + CNG + New + one-hot Model (Alto = baseline) + one-hot City (Islamabad = baseline)",
+    "80/20 split, random_state=42",
+    "LinearRegression inside a scikit-learn Pipeline"
+  ],
+  "reference_year": 2020,
+  "metrics": {
+    "test_mae_lakh": 1.219,
+    "test_rmse_lakh": 1.8,
+    "test_r2": 0.901,
+    "lab06_test_mae_lakh": 1.243,
+    "lab06_test_r2": 0.897,
+    "n_train": 3062,
+    "n_test": 766
+  },
+  "dataset": {
+    "ads": 20484,
+    "car_models": 303,
+    "brands": 23,
+    "cities": 61,
+    "year_min": 1915,
+    "year_max": 2020,
+    "median_price_lakh": 6.65,
+    "ads_used_for_model": 3828
+  },
+  "software": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  }
+}
