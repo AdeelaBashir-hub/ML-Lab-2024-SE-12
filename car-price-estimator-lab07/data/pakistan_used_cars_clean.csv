@@ -1,0 +1,19 @@
+brand,model,year,mileage,fuel_type,transmission,price_lakhs
+Suzuki,Alto,2022,25000,Petrol,Manual,24.5
+Suzuki,Alto,2023,12000,Petrol,Automatic,28.8
+Suzuki,Cultus,2020,48000,Petrol,Manual,26.5
+Suzuki,Cultus,2021,35000,Petrol,Automatic,31.2
+Suzuki,Wagon R,2019,62000,Petrol,Manual,22.0
+Suzuki,Swift,2022,28000,Petrol,Automatic,42.5
+Toyota,Corolla,2018,78000,Petrol,Manual,36.5
+Toyota,Corolla,2021,42000,Petrol,Automatic,52.0
+Toyota,Yaris,2022,31000,Petrol,Automatic,44.8
+Toyota,Vitz,2017,85000,Petrol,Automatic,33.5
+Toyota,Prius,2018,92000,Hybrid,Automatic,48.0
+Honda,Civic,2019,65000,Petrol,Automatic,54.5
+Honda,Civic,2022,24000,Petrol,Automatic,76.0
+Honda,City,2020,51000,Petrol,Manual,37.8
+Honda,City,2022,29000,Petrol,Automatic,46.5
+Honda,Vezel,2016,95000,Hybrid,Automatic,49.5
+Kia,Sportage,2021,38000,Petrol,Automatic,68.5
+Hyundai,Tucson,2021,41000,Petrol,Automatic,69.0

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PakWheels Style — Used Car Price & Mileage Estimator</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-overlay">
+      <span class="badge">ML Lab 07 • FastAPI + Scikit-Learn</span>
+      <h1>Used Car Price & Mileage Estimator</h1>
+      <p>Instant AI-powered valuation in PKR Lakhs & fuel efficiency diagnostics for Pakistan's auto market.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card form-card">
+      <h2>Enter Vehicle Details</h2>
+      <form id="predictForm">
+        <div class="grid">
+          <div class="field">
+            <label for="brand">Car Brand</label>
+            <select id="brand" required></select>
+          </div>
+          <div class="field">
+            <label for="model">Car Model</label>
+            <select id="model" required></select>
+          </div>
+          <div class="field">
+            <label for="year">Model Year</label>
+            <input type="number" id="year" min="1995" max="2026" value="2021" required />
+          </div>
+          <div class="field">
+            <label for="mileage">Driven Mileage (KM)</label>
+            <input type="number" id="mileage" min="0" max="500000" value="42000" required />
+          </div>
+          <div class="field">
+            <label for="fuel_type">Fuel Type</label>
+            <select id="fuel_type" required></select>
+          </div>
+          <div class="field">
+            <label for="transmission">Transmission</label>
+            <select id="transmission" required></select>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary">Calculate Valuation</button>
+      </form>
+    </section>
+
+    <section id="resultCard" class="card result-card hidden">
+      <h2>Estimated Market Valuation</h2>
+      <div class="metrics">
+        <div class="metric-box highlight">
+          <span class="label">Estimated Price</span>
+          <strong id="priceOut">--</strong>
+        </div>
+        <div class="metric-box">
+          <span class="label">Est. Fuel Average</span>
+          <strong id="mileageOut">--</strong>
+        </div>
+        <div class="metric-box">
+          <span class="label">Condition Tier</span>
+          <strong id="conditionOut">--</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
