@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoPulse Pakistan — Used Car Price & Mileage Estimator</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="logo">AutoPulse<span>PK</span></div>
+      <span class="nav-tag" id="datasetBadge">20,484 Verified Market Listings</span>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-overlay">
+      <div class="hero-pill">23 Brands • 303 Models • 61 Cities • 1915–2020 Dataset</div>
+      <h1>Pakistan Used Car Price & Mileage Estimator</h1>
+      <p>Trained directly on 20,484 real Pakistani car listings for authentic, dataset-exact PKR valuations and vehicle diagnostics.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card form-card">
+      <div class="card-header">
+        <h2>Vehicle Details</h2>
+        <span class="sub-hint" id="modelYearHint">Select brand & model to see dataset year range</span>
+      </div>
+      <form id="predictForm">
+        <div class="grid">
+          <div class="field">
+            <label for="brand">Brand</label>
+            <select id="brand" required></select>
+          </div>
+          <div class="field">
+            <label for="model">Car Model</label>
+            <select id="model" required></select>
+          </div>
+          <div class="field">
+            <label for="year">Manufacturing Year</label>
+            <input type="number" id="year" min="1915" max="2020" value="2013" required />
+          </div>
+          <div class="field">
+            <label for="condition">Condition</label>
+            <select id="condition" required></select>
+          </div>
+          <div class="field">
+            <label for="fuel">Fuel Type</label>
+            <select id="fuel" required></select>
+          </div>
+          <div class="field">
+            <label for="registered_city">Registered City</label>
+            <select id="registered_city" required></select>
+          </div>
+          <div class="field">
+            <label for="transaction_type">Sale / Transaction Type</label>
+            <select id="transaction_type" required></select>
+          </div>
+          <div class="field">
+            <label for="kms_driven">Mileage (KMs Driven)</label>
+            <input type="number" id="kms_driven" min="0" max="1000000" value="100000" required />
+          </div>
+        </div>
+        <button type="submit" class="btn-primary" id="submitBtn">Calculate Estimated Price</button>
+      </form>
+    </section>
+
+    <section id="resultCard" class="card result-card hidden">
+      <div class="card-header">
+        <h2>Estimated Valuation & Diagnostics</h2>
+        <span id="vehicleSummary" class="summary-pill"></span>
+      </div>
+
+      <div class="price-banner">
+        <span class="banner-label">Estimated Market Value</span>
+        <div class="banner-price" id="priceOut">PKR -- Lakhs</div>
+        <div class="banner-exact" id="exactPkrOut">Exact Amount: PKR --</div>
+        <div class="banner-range" id="rangeOut">Fair Market Bracket: PKR -- to -- Lakhs</div>
+      </div>
+
+      <div class="metrics">
+        <div class="metric-box">
+          <span class="label">Est. Fuel Average</span>
+          <strong id="mileageOut">--</strong>
+        </div>
+        <div class="metric-box">
+          <span class="label">Condition Assessment</span>
+          <strong id="conditionOut">--</strong>
+        </div>
+        <div class="metric-box">
+          <span class="label">Market Liquidity</span>
+          <strong id="demandOut">--</strong>
+        </div>
+        <div class="metric-box">
+          <span class="label">Vehicle Age (Dataset Ref)</span>
+          <strong id="ageOut">--</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>AutoPulse Pakistan • Trained on 20,484 Pakistan Used Cars Records (Scikit-Learn + FastAPI)</p>
+  </footer>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
