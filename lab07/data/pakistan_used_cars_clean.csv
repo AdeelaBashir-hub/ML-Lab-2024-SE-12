@@ -1,0 +1,1423 @@
+brand,model,year,condition,fuel_type,registered_city,seller_type,transmission,mileage,price_lakhs
+Suzuki,Alto,2011,Used,CNG,Rawalpindi,Individual,Automatic,115313,9.44
+Suzuki,Alto,2025,New,Petrol,Karachi,Individual,Automatic,864,40.28
+Suzuki,Alto,2008,Used,CNG,Sialkot,Showroom Certified,Automatic,210768,4.5
+Suzuki,Alto,2008,Used,Petrol,Peshawar,Dealer,Manual,237438,4.5
+Suzuki,Alto,2014,Used,CNG,Karachi,Dealer,Automatic,176149,11.38
+Suzuki,Alto,2019,Used,Petrol,Sialkot,Showroom Certified,Manual,84195,21.24
+Suzuki,Alto,2020,Used,Petrol,Muzaffarabad,Dealer,Manual,48546,24.26
+Suzuki,Alto,2010,Used,Petrol,Karachi,Individual,Automatic,125498,9.31
+Suzuki,Alto,2020,Used,Petrol,Multan,Dealer,Automatic,57508,25.17
+Suzuki,Alto,2016,Used,Petrol,Quetta,Individual,Manual,127636,15.85
+Suzuki,Alto,2015,Used,CNG,Quetta,Showroom Certified,Automatic,95980,15.9
+Suzuki,Alto,2018,Used,Petrol,Lahore,Dealer,Automatic,110571,21.81
+Suzuki,Alto,2010,Used,CNG,Quetta,Dealer,Automatic,145317,6.62
+Suzuki,Alto,2022,Certified Pre-Owned,Petrol,Gujranwala,Showroom Certified,Manual,14150,29.33
+Suzuki,Alto,2026,Used,Petrol,Sialkot,Individual,Manual,2000,34.0
+Suzuki,Alto,2011,Used,Petrol,Peshawar,Showroom Certified,Manual,129694,8.0
+Suzuki,Alto,2020,Used,Hybrid,Faisalabad,Showroom Certified,Manual,71814,27.93
+Suzuki,Alto,2008,Used,Petrol,Gujranwala,Dealer,Manual,226838,4.5
+Suzuki,Cultus,2018,Used,Hybrid,Sialkot,Individual,Automatic,66693,30.46
+Suzuki,Cultus,2016,Used,Petrol,Karachi,Showroom Certified,Manual,147891,19.13
+Suzuki,Cultus,2024,Used,Petrol,Gujranwala,Individual,Manual,17292,35.84
+Suzuki,Cultus,2023,Certified Pre-Owned,Petrol,Lahore,Individual,Automatic,28788,40.25
+Suzuki,Cultus,2010,Used,Hybrid,Gujranwala,Individual,Automatic,130278,10.14
+Suzuki,Cultus,2023,Used,Hybrid,Gujranwala,Showroom Certified,Automatic,26215,42.98
+Suzuki,Cultus,2017,Used,Petrol,Gujranwala,Dealer,Automatic,94431,22.92
+Suzuki,Cultus,2015,Used,Petrol,Gujranwala,Individual,Manual,87782,18.4
+Suzuki,Cultus,2008,Used,Petrol,Karachi,Individual,Automatic,144584,6.47
+Suzuki,Cultus,2010,Used,Petrol,Sialkot,Individual,Manual,181698,6.91
+Suzuki,Cultus,2026,Certified Pre-Owned,Hybrid,Karachi,Individual,Automatic,35996,50.96
+Suzuki,Cultus,2019,Used,Hybrid,Lahore,Showroom Certified,Manual,74737,31.26
+Suzuki,Cultus,2011,Used,Petrol,Rawalpindi,Individual,Automatic,119318,10.84
+Suzuki,Cultus,2022,Certified Pre-Owned,Petrol,Rawalpindi,Individual,Automatic,17025,36.48
+Suzuki,Cultus,2025,New,Petrol,Rawalpindi,Individual,Automatic,1335,46.72
+Suzuki,Cultus,2023,Certified Pre-Owned,Petrol,Peshawar,Individual,Automatic,31282,39.26
+Suzuki,Cultus,2016,Used,Hybrid,Peshawar,Showroom Certified,Automatic,144488,25.05
+Suzuki,Cultus,2025,Used,Petrol,Muzaffarabad,Showroom Certified,Automatic,8924,42.31
+Suzuki,Wagon R,2018,Used,Hybrid,Gujranwala,Individual,Manual,63429,23.99
+Suzuki,Wagon R,2024,Certified Pre-Owned,Petrol,Karachi,Showroom Certified,Manual,17178,37.9
+Suzuki,Wagon R,2020,Used,Petrol,Muzaffarabad,Individual,Manual,50394,25.96
+Suzuki,Wagon R,2021,Used,Petrol,Rawalpindi,Showroom Certified,Automatic,58696,31.04
+Suzuki,Wagon R,2015,Used,Petrol,Quetta,Dealer,Manual,104413,16.6
+Suzuki,Wagon R,2010,Used,Petrol,Gujranwala,Individual,Automatic,121117,8.97
+Suzuki,Wagon R,2012,Used,Petrol,Multan,Dealer,Automatic,202992,9.46
+Suzuki,Wagon R,2025,Used,Petrol,Gujranwala,Dealer,Manual,14904,36.23
+Suzuki,Wagon R,2011,Used,Petrol,Karachi,Individual,Automatic,218129,8.85
+Suzuki,Wagon R,2012,Used,Petrol,Multan,Individual,Manual,133596,11.24
+Suzuki,Wagon R,2016,Used,Petrol,Karachi,Showroom Certified,Automatic,112905,20.72
+Suzuki,Wagon R,2016,Used,Petrol,Quetta,Dealer,Automatic,78306,19.93
+Suzuki,Wagon R,2022,Used,Petrol,Karachi,Showroom Certified,Automatic,42830,34.72
+Suzuki,Wagon R,2025,New,Petrol,Islamabad,Individual,Automatic,756,44.19
+Suzuki,Wagon R,2009,Used,Petrol,Rawalpindi,Showroom Certified,Manual,242112,4.5
+Suzuki,Wagon R,2025,Used,Petrol,Islamabad,Individual,Automatic,12154,39.41
+Suzuki,Wagon R,2008,Used,Petrol,Quetta,Showroom Certified,Automatic,159213,5.6
+Suzuki,Wagon R,2016,Used,Petrol,Lahore,Dealer,Automatic,86939,20.52
+Suzuki,Swift,2022,Certified Pre-Owned,Petrol,Quetta,Individual,Automatic,19915,53.14
+Suzuki,Swift,2016,Used,Petrol,Quetta,Showroom Certified,Automatic,139826,30.52
+Suzuki,Swift,2025,Certified Pre-Owned,Petrol,Faisalabad,Individual,Manual,22118,56.11
+Suzuki,Swift,2021,Certified Pre-Owned,Hybrid,Gujranwala,Individual,Manual,25557,51.96
+Suzuki,Swift,2026,New,Hybrid,Gujranwala,Showroom Certified,Automatic,90,84.0
+Suzuki,Swift,2014,Used,Petrol,Multan,Showroom Certified,Manual,122779,23.2
+Suzuki,Swift,2011,Used,Petrol,Faisalabad,Showroom Certified,Manual,193472,12.5
+Suzuki,Swift,2020,Used,Petrol,Peshawar,Showroom Certified,Automatic,76374,45.8
+Suzuki,Swift,2013,Used,Petrol,Gujranwala,Individual,Automatic,157512,20.05
+Suzuki,Swift,2014,Used,Petrol,Sialkot,Dealer,Automatic,128689,25.53
+Suzuki,Swift,2024,Used,Petrol,Karachi,Dealer,Manual,28517,54.23
+Suzuki,Swift,2018,Used,Petrol,Faisalabad,Individual,Manual,65603,35.74
+Suzuki,Swift,2012,Used,Petrol,Muzaffarabad,Individual,Automatic,107564,20.02
+Suzuki,Swift,2026,New,Hybrid,Peshawar,Individual,Automatic,1426,79.44
+Suzuki,Swift,2008,Used,Petrol,Rawalpindi,Individual,Automatic,255509,4.5
+Suzuki,Swift,2024,Used,Petrol,Islamabad,Dealer,Automatic,23361,59.27
+Suzuki,Swift,2025,Used,Hybrid,Sialkot,Individual,Manual,14185,61.86
+Suzuki,Swift,2023,Used,Petrol,Sialkot,Showroom Certified,Manual,39414,49.94
+Suzuki,Mehran,2022,Certified Pre-Owned,Petrol,Faisalabad,Dealer,Manual,23725,14.1
+Suzuki,Mehran,2025,New,Petrol,Peshawar,Showroom Certified,Manual,308,18.3
+Suzuki,Mehran,2014,Used,CNG,Multan,Showroom Certified,Manual,95780,6.44
+Suzuki,Mehran,2009,Used,CNG,Peshawar,Showroom Certified,Manual,153871,4.5
+Suzuki,Mehran,2008,Used,CNG,Sialkot,Individual,Manual,250658,4.5
+Suzuki,Mehran,2017,Used,CNG,Gujranwala,Showroom Certified,Manual,118359,8.84
+Suzuki,Mehran,2015,Used,CNG,Peshawar,Dealer,Manual,122778,5.56
+Suzuki,Mehran,2018,Used,Hybrid,Hyderabad,Individual,Manual,100132,11.82
+Suzuki,Mehran,2012,Used,Petrol,Peshawar,Showroom Certified,Manual,207975,4.5
+Suzuki,Mehran,2008,Used,CNG,Islamabad,Dealer,Manual,146332,4.5
+Suzuki,Mehran,2016,Used,Petrol,Sialkot,Dealer,Manual,103432,8.01
+Suzuki,Mehran,2020,Used,Hybrid,Faisalabad,Individual,Manual,57521,13.09
+Suzuki,Mehran,2025,New,Petrol,Quetta,Individual,Manual,716,19.07
+Suzuki,Mehran,2009,Used,Petrol,Rawalpindi,Individual,Manual,223664,4.5
+Suzuki,Mehran,2015,Used,Petrol,Muzaffarabad,Individual,Manual,92913,7.54
+Suzuki,Mehran,2016,Used,Petrol,Muzaffarabad,Showroom Certified,Manual,132517,9.32
+Suzuki,Mehran,2011,Used,Petrol,Faisalabad,Individual,Manual,200001,4.5
+Suzuki,Mehran,2017,Used,CNG,Peshawar,Showroom Certified,Manual,106366,7.71
+Suzuki,Bolan,2026,Used,Petrol,Quetta,Showroom Certified,Manual,2000,21.25
+Suzuki,Bolan,2026,Certified Pre-Owned,Petrol,Karachi,Showroom Certified,Manual,33074,22.06
+Suzuki,Bolan,2008,Used,CNG,Karachi,Dealer,Manual,249692,4.5
+Suzuki,Bolan,2022,Used,Petrol,Muzaffarabad,Showroom Certified,Manual,43064,17.02
+Suzuki,Bolan,2022,Used,Petrol,Multan,Individual,Manual,51930,16.36
+Suzuki,Bolan,2010,Used,CNG,Rawalpindi,Dealer,Manual,153471,4.5
+Suzuki,Bolan,2020,Used,Hybrid,Multan,Individual,Manual,60137,15.48
+Suzuki,Bolan,2019,Used,Petrol,Faisalabad,Showroom Certified,Manual,94386,13.41
+Suzuki,Bolan,2016,Used,Petrol,Karachi,Individual,Manual,116684,10.36
+Suzuki,Bolan,2023,Used,Hybrid,Quetta,Showroom Certified,Manual,27907,19.61
+Suzuki,Bolan,2008,Used,Petrol,Peshawar,Showroom Certified,Manual,147562,4.5
+Suzuki,Bolan,2026,Used,Petrol,Multan,Showroom Certified,Manual,2000,20.41
+Suzuki,Bolan,2017,Used,Petrol,Hyderabad,Individual,Manual,84469,10.39
+Suzuki,Bolan,2025,Used,Hybrid,Faisalabad,Showroom Certified,Manual,8936,22.11
+Suzuki,Bolan,2024,Used,Petrol,Faisalabad,Individual,Manual,29707,17.27
+Suzuki,Bolan,2017,Used,Petrol,Faisalabad,Individual,Manual,68455,12.23
+Suzuki,Bolan,2025,Used,Hybrid,Karachi,Individual,Manual,12284,21.81
+Suzuki,Bolan,2023,Used,Petrol,Faisalabad,Dealer,Manual,30165,16.17
+Suzuki,Every,2010,Used,Petrol,Quetta,Showroom Certified,Manual,168084,4.5
+Suzuki,Every,2012,Used,Petrol,Rawalpindi,Individual,Automatic,190169,7.89
+Suzuki,Every,2021,Used,Petrol,Peshawar,Dealer,Manual,67152,21.47
+Suzuki,Every,2017,Used,Hybrid,Muzaffarabad,Showroom Certified,Automatic,125561,17.4
+Suzuki,Every,2011,Used,Petrol,Rawalpindi,Dealer,Manual,219103,5.66
+Suzuki,Every,2013,Used,Petrol,Lahore,Dealer,Automatic,120886,11.06
+Suzuki,Every,2023,Certified Pre-Owned,Petrol,Faisalabad,Showroom Certified,Manual,20170,26.47
+Suzuki,Every,2010,Used,Petrol,Muzaffarabad,Showroom Certified,Manual,202486,5.34
+Suzuki,Every,2014,Used,Petrol,Islamabad,Dealer,Manual,128262,12.01
+Suzuki,Every,2010,Used,Petrol,Hyderabad,Showroom Certified,Manual,127156,7.25
+Suzuki,Every,2022,Certified Pre-Owned,Hybrid,Gujranwala,Showroom Certified,Automatic,24928,29.4
+Suzuki,Every,2010,Used,Hybrid,Multan,Showroom Certified,Manual,191764,5.32
+Suzuki,Every,2010,Used,Petrol,Faisalabad,Showroom Certified,Manual,147470,4.7
+Suzuki,Every,2013,Used,Hybrid,Islamabad,Showroom Certified,Automatic,143373,12.49
+Suzuki,Every,2023,Used,Hybrid,Multan,Showroom Certified,Automatic,33075,28.34
+Suzuki,Every,2013,Used,Hybrid,Quetta,Dealer,Automatic,129655,12.94
+Suzuki,Every,2025,New,Petrol,Multan,Individual,Automatic,180,33.65
+Suzuki,Every,2020,Used,Petrol,Gujranwala,Dealer,Manual,83920,18.73
+Suzuki,Ciaz,2014,Used,Hybrid,Sialkot,Individual,Manual,136659,18.57
+Suzuki,Ciaz,2025,New,Hybrid,Sialkot,Individual,Manual,589,53.2
+Suzuki,Ciaz,2015,Used,Petrol,Lahore,Showroom Certified,Manual,141057,19.88
+Suzuki,Ciaz,2015,Used,Petrol,Karachi,Showroom Certified,Automatic,164361,22.09
+Suzuki,Ciaz,2023,Used,Petrol,Sialkot,Dealer,Automatic,29066,40.7
+Suzuki,Ciaz,2025,New,Petrol,Faisalabad,Dealer,Automatic,390,53.06
+Suzuki,Ciaz,2024,Certified Pre-Owned,Petrol,Faisalabad,Showroom Certified,Manual,5168,44.03
+Suzuki,Ciaz,2023,Used,Hybrid,Multan,Showroom Certified,Automatic,32547,47.84
+Suzuki,Ciaz,2020,Used,Petrol,Hyderabad,Individual,Automatic,65490,33.28
+Suzuki,Ciaz,2015,Used,Hybrid,Multan,Showroom Certified,Automatic,153121,23.97
+Suzuki,Ciaz,2020,Used,Petrol,Lahore,Individual,Automatic,62373,34.29
+Suzuki,Ciaz,2026,Certified Pre-Owned,Petrol,Sialkot,Individual,Manual,33855,45.64
+Suzuki,Ciaz,2021,Used,Petrol,Faisalabad,Dealer,Automatic,73873,35.9
+Suzuki,Ciaz,2020,Used,Petrol,Gujranwala,Dealer,Manual,74242,31.93
+Suzuki,Ciaz,2023,Used,Petrol,Quetta,Showroom Certified,Automatic,23307,43.36
+Suzuki,Ciaz,2015,Used,Hybrid,Quetta,Showroom Certified,Automatic,144108,25.25
+Suzuki,Ciaz,2022,Certified Pre-Owned,Petrol,Multan,Individual,Automatic,24625,40.08
+Suzuki,Ciaz,2019,Used,Petrol,Peshawar,Showroom Certified,Manual,75111,29.94
+Suzuki,Liana,2013,Used,Petrol,Peshawar,Showroom Certified,Manual,114073,8.35
+Suzuki,Liana,2023,Used,Hybrid,Faisalabad,Dealer,Manual,25720,20.17
+Suzuki,Liana,2008,Used,Hybrid,Quetta,Showroom Certified,Automatic,256352,4.5
+Suzuki,Liana,2022,Used,Petrol,Peshawar,Showroom Certified,Manual,59629,16.74
+Suzuki,Liana,2017,Used,Hybrid,Karachi,Individual,Automatic,80947,14.66
+Suzuki,Liana,2019,Used,Petrol,Quetta,Dealer,Automatic,82677,14.49
+Suzuki,Liana,2026,Used,Hybrid,Rawalpindi,Showroom Certified,Automatic,2000,27.46
+Suzuki,Liana,2015,Used,Petrol,Hyderabad,Showroom Certified,Manual,135020,9.89
+Suzuki,Liana,2012,Used,Petrol,Sialkot,Individual,Automatic,170966,6.54
+Suzuki,Liana,2012,Used,Petrol,Hyderabad,Dealer,Automatic,114464,6.71
+Suzuki,Liana,2012,Used,Petrol,Gujranwala,Dealer,Manual,187583,6.35
+Suzuki,Liana,2016,Used,Hybrid,Hyderabad,Dealer,Automatic,143553,13.35
+Suzuki,Liana,2022,Used,Petrol,Hyderabad,Showroom Certified,Manual,34222,18.92
+Suzuki,Liana,2025,Used,Petrol,Multan,Showroom Certified,Automatic,7604,23.35
+Suzuki,Liana,2016,Used,Petrol,Quetta,Individual,Automatic,118842,11.09
+Suzuki,Liana,2025,Used,Hybrid,Faisalabad,Showroom Certified,Manual,12357,23.3
+Suzuki,Liana,2012,Used,Petrol,Sialkot,Individual,Automatic,109761,6.41
+Suzuki,Liana,2025,New,Petrol,Hyderabad,Showroom Certified,Manual,929,25.42
+Toyota,Corolla,2021,Used,Hybrid,Karachi,Dealer,Manual,64747,60.06
+Toyota,Corolla,2016,Used,Petrol,Sialkot,Dealer,Automatic,77453,40.03
+Toyota,Corolla,2019,Used,Petrol,Quetta,Dealer,Manual,57716,44.71
+Toyota,Corolla,2016,Used,Petrol,Karachi,Showroom Certified,Automatic,89235,39.78
+Toyota,Corolla,2008,Used,Petrol,Islamabad,Showroom Certified,Automatic,141828,9.85
+Toyota,Corolla,2025,New,Petrol,Islamabad,Showroom Certified,Automatic,442,85.89
+Toyota,Corolla,2012,Used,Petrol,Karachi,Showroom Certified,Automatic,208690,21.37
+Toyota,Corolla,2012,Used,Petrol,Multan,Individual,Manual,106560,20.91
+Toyota,Corolla,2009,Used,Hybrid,Karachi,Showroom Certified,Manual,143661,13.6
+Toyota,Corolla,2022,Used,Petrol,Gujranwala,Individual,Automatic,45397,59.85
+Toyota,Corolla,2009,Used,Petrol,Quetta,Individual,Automatic,220223,7.22
+Toyota,Corolla,2023,Used,Petrol,Hyderabad,Dealer,Automatic,32091,62.93
+Toyota,Corolla,2010,Used,Petrol,Islamabad,Dealer,Automatic,158653,16.24
+Toyota,Corolla,2026,Certified Pre-Owned,Petrol,Gujranwala,Showroom Certified,Automatic,44150,78.12
+Toyota,Corolla,2011,Used,Petrol,Sialkot,Individual,Automatic,208439,15.02
+Toyota,Corolla,2022,Used,Petrol,Multan,Showroom Certified,Automatic,51888,60.3
+Toyota,Corolla,2012,Used,Hybrid,Karachi,Individual,Automatic,177116,23.66
+Toyota,Corolla,2011,Used,Petrol,Gujranwala,Individual,Automatic,196266,16.1
+Toyota,Yaris,2025,Used,Hybrid,Lahore,Dealer,Manual,10581,71.61
+Toyota,Yaris,2019,Used,Petrol,Quetta,Dealer,Automatic,57939,45.69
+Toyota,Yaris,2011,Used,Petrol,Faisalabad,Showroom Certified,Automatic,151887,17.4
+Toyota,Yaris,2021,Used,Petrol,Quetta,Showroom Certified,Manual,74045,47.91
+Toyota,Yaris,2013,Used,Petrol,Multan,Individual,Automatic,124143,23.6
+Toyota,Yaris,2012,Used,Hybrid,Islamabad,Showroom Certified,Automatic,164463,25.23
+Toyota,Yaris,2008,Used,Petrol,Peshawar,Dealer,Automatic,147387,8.38
+Toyota,Yaris,2019,Used,Petrol,Muzaffarabad,Individual,Manual,68860,42.18
+Toyota,Yaris,2012,Used,Petrol,Karachi,Dealer,Manual,121528,20.65
+Toyota,Yaris,2021,Used,Petrol,Gujranwala,Individual,Automatic,54076,51.11
+Toyota,Yaris,2011,Used,Hybrid,Quetta,Dealer,Manual,144365,17.78
+Toyota,Yaris,2020,Used,Petrol,Rawalpindi,Dealer,Automatic,89300,48.85
+Toyota,Yaris,2012,Used,Petrol,Karachi,Individual,Automatic,185236,19.16
+Toyota,Yaris,2021,Certified Pre-Owned,Petrol,Gujranwala,Showroom Certified,Manual,29917,54.03
+Toyota,Yaris,2010,Used,Petrol,Lahore,Dealer,Automatic,167648,15.44
+Toyota,Yaris,2018,Used,Hybrid,Quetta,Dealer,Manual,94545,42.71
+Toyota,Yaris,2020,Used,Petrol,Muzaffarabad,Dealer,Automatic,45938,50.76
+Toyota,Yaris,2019,Used,Petrol,Peshawar,Showroom Certified,Automatic,57126,47.12
+Toyota,Vitz,2010,Used,Petrol,Multan,Individual,Manual,167492,8.53
+Toyota,Vitz,2013,Used,Petrol,Gujranwala,Individual,Manual,104946,18.54
+Toyota,Vitz,2019,Used,Petrol,Karachi,Individual,Automatic,70932,34.6
+Toyota,Vitz,2013,Used,Petrol,Quetta,Dealer,Automatic,156233,17.71
+Toyota,Vitz,2026,Used,Petrol,Multan,Individual,Manual,2000,48.42
+Toyota,Vitz,2023,Used,Petrol,Lahore,Dealer,Manual,29313,43.44
+Toyota,Vitz,2017,Used,Petrol,Multan,Dealer,Automatic,98667,28.16
+Toyota,Vitz,2010,Used,Hybrid,Muzaffarabad,Showroom Certified,Automatic,193801,12.97
+Toyota,Vitz,2009,Used,Petrol,Muzaffarabad,Dealer,Automatic,184841,7.53
+Toyota,Vitz,2009,Used,Petrol,Karachi,Showroom Certified,Manual,184941,7.47
+Toyota,Vitz,2009,Used,Hybrid,Gujranwala,Showroom Certified,Automatic,159087,10.86
+Toyota,Vitz,2019,Used,Petrol,Peshawar,Dealer,Automatic,72074,35.2
+Toyota,Vitz,2009,Used,Petrol,Multan,Individual,Automatic,228126,5.72
+Toyota,Vitz,2020,Used,Petrol,Karachi,Showroom Certified,Automatic,57786,40.01
+Toyota,Vitz,2019,Used,Hybrid,Muzaffarabad,Showroom Certified,Automatic,68787,41.28
+Toyota,Vitz,2017,Used,Petrol,Quetta,Showroom Certified,Automatic,105227,30.35
+Toyota,Vitz,2024,Certified Pre-Owned,Petrol,Multan,Dealer,Automatic,32748,49.42
+Toyota,Vitz,2014,Used,Hybrid,Rawalpindi,Individual,Automatic,120755,23.18
+Toyota,Prius,2017,Used,Hybrid,Gujranwala,Showroom Certified,Automatic,124498,50.09
+Toyota,Prius,2024,Certified Pre-Owned,Hybrid,Islamabad,Showroom Certified,Manual,27070,82.19
+Toyota,Prius,2013,Used,Hybrid,Muzaffarabad,Individual,Manual,115132,30.19
+Toyota,Prius,2009,Used,Hybrid,Hyderabad,Individual,Manual,179884,13.08
+Toyota,Prius,2017,Used,Hybrid,Rawalpindi,Showroom Certified,Automatic,118286,49.02
+Toyota,Prius,2023,Used,Hybrid,Muzaffarabad,Dealer,Manual,26865,71.02
+Toyota,Prius,2017,Used,Hybrid,Gujranwala,Dealer,Manual,120023,45.48
+Toyota,Prius,2014,Used,Hybrid,Faisalabad,Individual,Automatic,162113,33.97
+Toyota,Prius,2019,Used,Hybrid,Hyderabad,Showroom Certified,Automatic,81613,60.45
+Toyota,Prius,2017,Used,Hybrid,Faisalabad,Dealer,Automatic,73161,52.13
+Toyota,Prius,2012,Used,Hybrid,Rawalpindi,Dealer,Automatic,192259,25.97
+Toyota,Prius,2008,Used,Hybrid,Gujranwala,Dealer,Automatic,191011,9.09
+Toyota,Prius,2010,Used,Hybrid,Multan,Individual,Automatic,164989,19.18
+Toyota,Prius,2018,Used,Hybrid,Lahore,Dealer,Automatic,107482,55.81
+Toyota,Prius,2023,Used,Hybrid,Sialkot,Dealer,Manual,25622,71.46
+Toyota,Prius,2010,Used,Hybrid,Islamabad,Showroom Certified,Automatic,122280,23.87
+Toyota,Prius,2024,Used,Hybrid,Faisalabad,Individual,Automatic,26642,78.08
+Toyota,Prius,2021,Used,Hybrid,Karachi,Dealer,Automatic,60855,69.62
+Toyota,Aqua,2008,Used,Hybrid,Rawalpindi,Showroom Certified,Manual,220313,4.73
+Toyota,Aqua,2021,Certified Pre-Owned,Hybrid,Muzaffarabad,Dealer,Automatic,28122,58.31
+Toyota,Aqua,2010,Used,Hybrid,Karachi,Showroom Certified,Automatic,182818,15.81
+Toyota,Aqua,2024,Used,Hybrid,Lahore,Showroom Certified,Automatic,20856,68.99
+Toyota,Aqua,2019,Used,Hybrid,Multan,Individual,Automatic,65816,46.79
+Toyota,Aqua,2011,Used,Hybrid,Multan,Individual,Manual,199293,13.39
+Toyota,Aqua,2025,Used,Hybrid,Sialkot,Showroom Certified,Manual,13727,65.4
+Toyota,Aqua,2013,Used,Hybrid,Hyderabad,Dealer,Automatic,176621,23.1
+Toyota,Aqua,2014,Used,Hybrid,Lahore,Dealer,Automatic,93942,33.32
+Toyota,Aqua,2024,Used,Hybrid,Faisalabad,Individual,Automatic,27231,64.91
+Toyota,Aqua,2014,Used,Hybrid,Quetta,Dealer,Automatic,115749,29.65
+Toyota,Aqua,2019,Used,Hybrid,Hyderabad,Dealer,Automatic,75439,48.66
+Toyota,Aqua,2020,Used,Hybrid,Sialkot,Showroom Certified,Automatic,60256,52.61
+Toyota,Aqua,2024,Certified Pre-Owned,Hybrid,Peshawar,Individual,Manual,10414,63.1
+Toyota,Aqua,2013,Used,Hybrid,Karachi,Individual,Automatic,150683,25.33
+Toyota,Aqua,2017,Used,Hybrid,Hyderabad,Dealer,Manual,88188,36.73
+Toyota,Aqua,2022,Used,Hybrid,Muzaffarabad,Dealer,Automatic,31270,58.62
+Toyota,Aqua,2009,Used,Hybrid,Peshawar,Dealer,Manual,137067,12.11
+Toyota,Fortuner,2013,Used,Diesel,Quetta,Dealer,Manual,190396,70.28
+Toyota,Fortuner,2010,Used,Petrol,Peshawar,Showroom Certified,Automatic,148319,47.63
+Toyota,Fortuner,2012,Used,Petrol,Sialkot,Individual,Automatic,176301,60.55
+Toyota,Fortuner,2024,Used,Petrol,Karachi,Individual,Automatic,19715,206.11
+Toyota,Fortuner,2023,Used,Diesel,Faisalabad,Showroom Certified,Automatic,43054,213.9
+Toyota,Fortuner,2017,Used,Petrol,Karachi,Individual,Automatic,114343,122.74
+Toyota,Fortuner,2022,Certified Pre-Owned,Diesel,Multan,Showroom Certified,Manual,34170,198.42
+Toyota,Fortuner,2010,Used,Petrol,Islamabad,Showroom Certified,Automatic,185999,45.34
+Toyota,Fortuner,2013,Used,Diesel,Rawalpindi,Individual,Automatic,174885,79.29
+Toyota,Fortuner,2023,Certified Pre-Owned,Petrol,Gujranwala,Individual,Automatic,41308,196.42
+Toyota,Fortuner,2010,Used,Petrol,Hyderabad,Dealer,Manual,127889,45.44
+Toyota,Fortuner,2021,Used,Petrol,Karachi,Dealer,Manual,40265,162.88
+Toyota,Fortuner,2024,Certified Pre-Owned,Diesel,Peshawar,Showroom Certified,Automatic,41130,237.76
+Toyota,Fortuner,2009,Used,Diesel,Islamabad,Individual,Automatic,233502,30.3
+Toyota,Fortuner,2015,Used,Petrol,Faisalabad,Individual,Automatic,111046,99.7
+Toyota,Fortuner,2025,Used,Diesel,Quetta,Individual,Manual,12108,214.33
+Toyota,Fortuner,2026,New,Petrol,Lahore,Individual,Manual,1349,241.84
+Toyota,Fortuner,2026,Certified Pre-Owned,Petrol,Quetta,Individual,Manual,42495,208.57
+Toyota,Hilux Revo,2025,Used,Petrol,Sialkot,Individual,Automatic,11122,179.63
+Toyota,Hilux Revo,2013,Used,Petrol,Rawalpindi,Dealer,Automatic,140361,66.4
+Toyota,Hilux Revo,2018,Used,Petrol,Multan,Dealer,Manual,111689,101.0
+Toyota,Hilux Revo,2019,Used,Diesel,Rawalpindi,Dealer,Automatic,79536,136.53
+Toyota,Hilux Revo,2022,Certified Pre-Owned,Diesel,Peshawar,Showroom Certified,Automatic,11344,186.22
+Toyota,Hilux Revo,2013,Used,Petrol,Islamabad,Dealer,Automatic,176814,64.87
+Toyota,Hilux Revo,2022,Used,Diesel,Peshawar,Showroom Certified,Automatic,39256,173.51
+Toyota,Hilux Revo,2015,Used,Petrol,Lahore,Dealer,Automatic,100249,91.19
+Toyota,Hilux Revo,2023,Certified Pre-Owned,Diesel,Islamabad,Dealer,Automatic,5535,199.47
+Toyota,Hilux Revo,2020,Used,Petrol,Muzaffarabad,Showroom Certified,Automatic,61467,136.74
+Toyota,Hilux Revo,2025,Used,Petrol,Quetta,Showroom Certified,Manual,10877,171.6
+Toyota,Hilux Revo,2011,Used,Petrol,Multan,Individual,Manual,156814,40.31
+Toyota,Hilux Revo,2024,Used,Diesel,Hyderabad,Dealer,Automatic,15603,192.28
+Toyota,Hilux Revo,2024,Used,Diesel,Muzaffarabad,Dealer,Automatic,24093,189.57
+Toyota,Hilux Revo,2017,Used,Petrol,Muzaffarabad,Dealer,Manual,107576,94.77
+Toyota,Hilux Revo,2008,Used,Diesel,Muzaffarabad,Dealer,Automatic,184728,23.99
+Toyota,Hilux Revo,2008,Used,Petrol,Muzaffarabad,Showroom Certified,Manual,215582,11.46
+Toyota,Hilux Revo,2009,Used,Diesel,Quetta,Showroom Certified,Manual,201899,27.02
+Toyota,Passo,2020,Used,Petrol,Muzaffarabad,Showroom Certified,Automatic,51649,32.87
+Toyota,Passo,2008,Used,Hybrid,Peshawar,Showroom Certified,Automatic,194540,5.08
+Toyota,Passo,2024,Used,Petrol,Islamabad,Showroom Certified,Manual,28807,40.02
+Toyota,Passo,2018,Used,Hybrid,Peshawar,Dealer,Manual,119887,29.06
+Toyota,Passo,2022,Used,Petrol,Hyderabad,Showroom Certified,Manual,40269,35.68
+Toyota,Passo,2016,Used,Petrol,Faisalabad,Showroom Certified,Automatic,120755,22.82
+Toyota,Passo,2017,Used,Petrol,Hyderabad,Dealer,Manual,119554,22.25
+Toyota,Passo,2019,Used,Petrol,Karachi,Showroom Certified,Automatic,81925,32.17
+Toyota,Passo,2020,Used,Hybrid,Islamabad,Dealer,Automatic,85309,36.24
+Toyota,Passo,2010,Used,Hybrid,Faisalabad,Showroom Certified,Manual,161563,10.18
+Toyota,Passo,2014,Used,Petrol,Hyderabad,Dealer,Manual,164515,14.74
+Toyota,Passo,2026,New,Petrol,Rawalpindi,Individual,Manual,103,47.98
+Toyota,Passo,2018,Used,Petrol,Islamabad,Individual,Manual,103041,26.49
+Toyota,Passo,2013,Used,Hybrid,Quetta,Individual,Automatic,137173,18.87
+Toyota,Passo,2017,Used,Petrol,Quetta,Showroom Certified,Automatic,89178,25.77
+Toyota,Passo,2009,Used,Petrol,Islamabad,Individual,Automatic,243936,5.92
+Toyota,Passo,2020,Used,Petrol,Faisalabad,Individual,Manual,80458,27.76
+Toyota,Passo,2026,Used,Hybrid,Gujranwala,Showroom Certified,Manual,2000,49.49
+Toyota,Raize,2012,Used,Hybrid,Rawalpindi,Individual,Automatic,194361,28.86
+Toyota,Raize,2022,Used,Petrol,Multan,Dealer,Manual,51557,71.12
+Toyota,Raize,2014,Used,Hybrid,Gujranwala,Dealer,Automatic,105794,44.6
+Toyota,Raize,2011,Used,Petrol,Multan,Individual,Automatic,133287,23.68
+Toyota,Raize,2020,Used,Petrol,Faisalabad,Showroom Certified,Automatic,55598,70.28
+Toyota,Raize,2008,Used,Petrol,Rawalpindi,Individual,Manual,170309,8.85
+Toyota,Raize,2022,Certified Pre-Owned,Petrol,Karachi,Showroom Certified,Manual,31569,81.0
+Toyota,Raize,2017,Used,Petrol,Islamabad,Dealer,Automatic,92309,54.27
+Toyota,Raize,2019,Used,Hybrid,Quetta,Individual,Manual,74331,64.64
+Toyota,Raize,2010,Used,Petrol,Muzaffarabad,Individual,Automatic,183060,16.27
+Toyota,Raize,2025,Certified Pre-Owned,Petrol,Multan,Showroom Certified,Automatic,40170,96.59
+Toyota,Raize,2014,Used,Hybrid,Gujranwala,Dealer,Automatic,154522,42.94
+Toyota,Raize,2022,Certified Pre-Owned,Hybrid,Lahore,Showroom Certified,Manual,32225,89.73
+Toyota,Raize,2017,Used,Hybrid,Lahore,Showroom Certified,Automatic,116321,61.49
+Toyota,Raize,2010,Used,Petrol,Karachi,Showroom Certified,Manual,125434,22.28
+Toyota,Raize,2010,Used,Hybrid,Faisalabad,Dealer,Automatic,238336,16.99
+Toyota,Raize,2012,Used,Hybrid,Peshawar,Dealer,Automatic,185411,31.63
+Toyota,Raize,2020,Used,Petrol,Multan,Individual,Manual,61904,60.46
+Toyota,Land Cruiser,2025,Certified Pre-Owned,Diesel,Faisalabad,Dealer,Automatic,19594,694.96
+Toyota,Land Cruiser,2025,Used,Petrol,Islamabad,Dealer,Automatic,9222,622.39
+Toyota,Land Cruiser,2011,Used,Petrol,Lahore,Individual,Manual,116124,159.66
+Toyota,Land Cruiser,2011,Used,Petrol,Quetta,Showroom Certified,Manual,179318,134.51
+Toyota,Land Cruiser,2015,Used,Petrol,Rawalpindi,Showroom Certified,Automatic,143594,277.43
+Toyota,Land Cruiser,2009,Used,Petrol,Hyderabad,Showroom Certified,Automatic,145367,110.41
+Toyota,Land Cruiser,2018,Used,Diesel,Gujranwala,Individual,Manual,74214,383.95
+Toyota,Land Cruiser,2016,Used,Diesel,Quetta,Dealer,Manual,79571,334.78
+Toyota,Land Cruiser,2009,Used,Petrol,Multan,Showroom Certified,Manual,251467,49.14
+Toyota,Land Cruiser,2012,Used,Diesel,Sialkot,Individual,Manual,136488,193.58
+Toyota,Land Cruiser,2017,Used,Diesel,Lahore,Showroom Certified,Automatic,125384,394.76
+Toyota,Land Cruiser,2021,Used,Diesel,Rawalpindi,Dealer,Automatic,42528,531.22
+Toyota,Land Cruiser,2022,Used,Diesel,Faisalabad,Dealer,Automatic,32773,565.66
+Toyota,Land Cruiser,2009,Used,Diesel,Hyderabad,Showroom Certified,Manual,238886,71.62
+Toyota,Land Cruiser,2023,Certified Pre-Owned,Petrol,Rawalpindi,Individual,Automatic,26821,559.85
+Toyota,Land Cruiser,2011,Used,Petrol,Hyderabad,Showroom Certified,Automatic,196523,143.49
+Toyota,Land Cruiser,2020,Used,Petrol,Peshawar,Dealer,Automatic,86180,433.81
+Toyota,Land Cruiser,2019,Used,Petrol,Sialkot,Dealer,Manual,68692,380.51
+Honda,Civic,2023,Used,Petrol,Multan,Dealer,Automatic,29705,81.5
+Honda,Civic,2015,Used,Petrol,Gujranwala,Showroom Certified,Automatic,143653,42.63
+Honda,Civic,2021,Certified Pre-Owned,Petrol,Peshawar,Showroom Certified,Automatic,17857,81.3
+Honda,Civic,2023,Used,Petrol,Sialkot,Showroom Certified,Automatic,43727,83.61
+Honda,Civic,2023,Used,Petrol,Islamabad,Showroom Certified,Automatic,38987,86.31
+Honda,Civic,2013,Used,Petrol,Lahore,Individual,Manual,186897,28.38
+Honda,Civic,2009,Used,Hybrid,Quetta,Individual,Automatic,224953,12.42
+Honda,Civic,2012,Used,Hybrid,Lahore,Showroom Certified,Automatic,105959,38.8
+Honda,Civic,2023,Used,Hybrid,Lahore,Showroom Certified,Automatic,22853,98.52
+Honda,Civic,2025,Certified Pre-Owned,Petrol,Karachi,Showroom Certified,Automatic,33218,99.36
+Honda,Civic,2014,Used,Petrol,Faisalabad,Dealer,Automatic,145780,36.12
+Honda,Civic,2020,Used,Petrol,Rawalpindi,Dealer,Manual,65654,62.72
+Honda,Civic,2010,Used,Petrol,Peshawar,Dealer,Automatic,198448,16.56
+Honda,Civic,2023,Certified Pre-Owned,Petrol,Sialkot,Dealer,Automatic,5619,88.85
+Honda,Civic,2018,Used,Petrol,Lahore,Individual,Manual,93951,52.51
+Honda,Civic,2026,Certified Pre-Owned,Petrol,Muzaffarabad,Showroom Certified,Manual,9872,94.46
+Honda,Civic,2018,Used,Petrol,Islamabad,Showroom Certified,Manual,60939,58.66
+Honda,Civic,2010,Used,Petrol,Peshawar,Showroom Certified,Manual,155913,19.05
+Honda,City,2018,Used,Petrol,Hyderabad,Individual,Manual,83030,36.92
+Honda,City,2019,Used,Hybrid,Karachi,Dealer,Automatic,55319,53.02
+Honda,City,2020,Used,Petrol,Quetta,Dealer,Automatic,88601,47.36
+Honda,City,2022,Used,Hybrid,Islamabad,Showroom Certified,Automatic,40674,65.14
+Honda,City,2020,Used,Petrol,Hyderabad,Individual,Automatic,48856,46.63
+Honda,City,2012,Used,Petrol,Peshawar,Dealer,Manual,144899,18.05
+Honda,City,2010,Used,Petrol,Multan,Dealer,Automatic,120623,14.79
+Honda,City,2010,Used,Hybrid,Gujranwala,Showroom Certified,Manual,142487,15.69
+Honda,City,2008,Used,Petrol,Muzaffarabad,Dealer,Manual,147098,8.27
+Honda,City,2008,Used,Hybrid,Hyderabad,Showroom Certified,Automatic,174399,10.44
+Honda,City,2015,Used,Petrol,Peshawar,Individual,Manual,129686,25.76
+Honda,City,2017,Used,Petrol,Islamabad,Dealer,Automatic,85617,38.75
+Honda,City,2017,Used,Petrol,Faisalabad,Individual,Automatic,100185,37.0
+Honda,City,2023,Used,Petrol,Faisalabad,Individual,Automatic,26899,58.42
+Honda,City,2018,Used,Hybrid,Sialkot,Dealer,Automatic,110496,44.98
+Honda,City,2012,Used,Petrol,Multan,Individual,Automatic,136545,21.41
+Honda,City,2018,Used,Hybrid,Rawalpindi,Dealer,Manual,77486,42.73
+Honda,City,2020,Used,Petrol,Gujranwala,Individual,Manual,61425,43.74
+Honda,BR-V,2025,New,Hybrid,Rawalpindi,Dealer,Manual,1489,88.56
+Honda,BR-V,2010,Used,Hybrid,Sialkot,Individual,Manual,218275,13.0
+Honda,BR-V,2015,Used,Petrol,Peshawar,Dealer,Manual,103346,31.04
+Honda,BR-V,2023,Used,Hybrid,Lahore,Dealer,Manual,34523,70.3
+Honda,BR-V,2025,Used,Petrol,Quetta,Dealer,Manual,8320,67.01
+Honda,BR-V,2009,Used,Hybrid,Peshawar,Individual,Automatic,199310,10.91
+Honda,BR-V,2016,Used,Petrol,Multan,Dealer,Automatic,91650,38.94
+Honda,BR-V,2026,Certified Pre-Owned,Hybrid,Faisalabad,Dealer,Automatic,6609,91.22
+Honda,BR-V,2010,Used,Petrol,Faisalabad,Dealer,Automatic,133928,16.82
+Honda,BR-V,2014,Used,Petrol,Karachi,Dealer,Automatic,136900,31.6
+Honda,BR-V,2022,Certified Pre-Owned,Petrol,Karachi,Individual,Manual,24678,62.16
+Honda,BR-V,2011,Used,Petrol,Rawalpindi,Showroom Certified,Manual,188678,14.88
+Honda,BR-V,2013,Used,Hybrid,Rawalpindi,Dealer,Automatic,129771,31.46
+Honda,BR-V,2013,Used,Hybrid,Lahore,Showroom Certified,Automatic,159946,31.68
+Honda,BR-V,2014,Used,Hybrid,Lahore,Showroom Certified,Automatic,130461,36.22
+Honda,BR-V,2016,Used,Petrol,Karachi,Showroom Certified,Manual,131424,34.86
+Honda,BR-V,2018,Used,Petrol,Quetta,Dealer,Automatic,71824,46.78
+Honda,BR-V,2018,Used,Hybrid,Karachi,Dealer,Manual,95818,48.48
+Honda,Vezel,2022,Used,Hybrid,Faisalabad,Showroom Certified,Manual,54412,73.14
+Honda,Vezel,2012,Used,Hybrid,Faisalabad,Individual,Automatic,137884,29.0
+Honda,Vezel,2012,Used,Hybrid,Muzaffarabad,Individual,Automatic,158636,28.65
+Honda,Vezel,2021,Certified Pre-Owned,Hybrid,Quetta,Individual,Manual,40217,70.7
+Honda,Vezel,2023,Certified Pre-Owned,Hybrid,Sialkot,Showroom Certified,Automatic,17261,88.86
+Honda,Vezel,2019,Used,Hybrid,Islamabad,Individual,Automatic,102471,63.36
+Honda,Vezel,2025,Used,Hybrid,Hyderabad,Dealer,Automatic,12635,92.53
+Honda,Vezel,2010,Used,Hybrid,Faisalabad,Individual,Automatic,187847,17.93
+Honda,Vezel,2025,Used,Hybrid,Gujranwala,Showroom Certified,Automatic,11742,93.52
+Honda,Vezel,2011,Used,Hybrid,Multan,Showroom Certified,Manual,142637,24.88
+Honda,Vezel,2009,Used,Hybrid,Gujranwala,Individual,Automatic,224400,13.28
+Honda,Vezel,2011,Used,Hybrid,Rawalpindi,Dealer,Manual,195298,21.09
+Honda,Vezel,2009,Used,Hybrid,Karachi,Dealer,Automatic,184840,16.77
+Honda,Vezel,2011,Used,Hybrid,Rawalpindi,Showroom Certified,Automatic,199758,23.4
+Honda,Vezel,2019,Used,Hybrid,Quetta,Dealer,Manual,97705,56.37
+Honda,Vezel,2012,Used,Hybrid,Lahore,Showroom Certified,Automatic,187409,29.05
+Honda,Vezel,2016,Used,Hybrid,Multan,Showroom Certified,Automatic,119764,48.94
+Honda,Vezel,2026,Used,Hybrid,Karachi,Individual,Manual,2000,92.17
+Honda,HR-V,2021,Used,Petrol,Islamabad,Individual,Manual,74718,76.75
+Honda,HR-V,2018,Used,Hybrid,Islamabad,Showroom Certified,Automatic,109708,79.47
+Honda,HR-V,2021,Used,Petrol,Gujranwala,Showroom Certified,Automatic,40331,87.45
+Honda,HR-V,2019,Used,Hybrid,Muzaffarabad,Individual,Automatic,76371,82.25
+Honda,HR-V,2010,Used,Hybrid,Quetta,Showroom Certified,Manual,207711,20.73
+Honda,HR-V,2010,Used,Hybrid,Peshawar,Individual,Automatic,215481,21.89
+Honda,HR-V,2018,Used,Petrol,Muzaffarabad,Individual,Manual,109700,59.21
+Honda,HR-V,2023,Used,Petrol,Karachi,Showroom Certified,Automatic,42618,101.44
+Honda,HR-V,2022,Certified Pre-Owned,Hybrid,Lahore,Dealer,Automatic,15353,112.36
+Honda,HR-V,2012,Used,Petrol,Faisalabad,Individual,Automatic,197625,29.04
+Honda,HR-V,2016,Used,Petrol,Peshawar,Showroom Certified,Automatic,81181,59.36
+Honda,HR-V,2015,Used,Petrol,Karachi,Individual,Manual,117911,46.07
+Honda,HR-V,2010,Used,Petrol,Quetta,Dealer,Manual,135923,21.02
+Honda,HR-V,2018,Used,Hybrid,Islamabad,Dealer,Manual,109026,70.09
+Honda,HR-V,2020,Used,Petrol,Multan,Dealer,Automatic,49019,81.56
+Honda,HR-V,2012,Used,Petrol,Quetta,Individual,Manual,145185,28.6
+Honda,HR-V,2026,New,Petrol,Multan,Showroom Certified,Automatic,1331,132.71
+Honda,HR-V,2012,Used,Hybrid,Karachi,Individual,Automatic,201588,34.37
+Honda,N-WGN,2011,Used,Hybrid,Peshawar,Dealer,Automatic,178827,13.06
+Honda,N-WGN,2015,Used,Petrol,Gujranwala,Showroom Certified,Automatic,105349,21.24
+Honda,N-WGN,2017,Used,Petrol,Faisalabad,Individual,Manual,120080,21.4
+Honda,N-WGN,2024,Certified Pre-Owned,Petrol,Lahore,Individual,Manual,30673,39.58
+Honda,N-WGN,2011,Used,Petrol,Lahore,Dealer,Manual,139621,11.98
+Honda,N-WGN,2012,Used,Hybrid,Gujranwala,Showroom Certified,Automatic,145618,15.22
+Honda,N-WGN,2023,Used,Petrol,Karachi,Individual,Manual,39833,34.99
+Honda,N-WGN,2009,Used,Hybrid,Faisalabad,Showroom Certified,Manual,245128,5.62
+Honda,N-WGN,2021,Used,Petrol,Karachi,Dealer,Automatic,52585,33.9
+Honda,N-WGN,2014,Used,Petrol,Multan,Dealer,Manual,177688,14.83
+Honda,N-WGN,2010,Used,Hybrid,Rawalpindi,Individual,Manual,157220,8.81
+Honda,N-WGN,2021,Certified Pre-Owned,Petrol,Quetta,Showroom Certified,Automatic,44900,36.98
+Honda,N-WGN,2013,Used,Petrol,Lahore,Individual,Manual,109145,15.23
+Honda,N-WGN,2019,Used,Petrol,Multan,Individual,Automatic,79957,29.06
+Honda,N-WGN,2016,Used,Petrol,Multan,Dealer,Automatic,129970,21.12
+Honda,N-WGN,2010,Used,Petrol,Sialkot,Showroom Certified,Automatic,151553,9.31
+Honda,N-WGN,2023,Used,Petrol,Karachi,Showroom Certified,Automatic,26254,40.96
+Honda,N-WGN,2011,Used,Petrol,Lahore,Individual,Automatic,138195,10.8
+Honda,Fit,2019,Used,Hybrid,Islamabad,Individual,Automatic,72606,38.56
+Honda,Fit,2021,Certified Pre-Owned,Hybrid,Hyderabad,Dealer,Automatic,21270,46.65
+Honda,Fit,2010,Used,Hybrid,Gujranwala,Showroom Certified,Automatic,188584,12.67
+Honda,Fit,2013,Used,Hybrid,Lahore,Dealer,Manual,119260,19.15
+Honda,Fit,2022,Used,Hybrid,Multan,Individual,Automatic,53205,45.4
+Honda,Fit,2008,Used,Hybrid,Muzaffarabad,Dealer,Automatic,184804,7.09
+Honda,Fit,2015,Used,Hybrid,Sialkot,Individual,Manual,120773,24.01
+Honda,Fit,2025,Certified Pre-Owned,Hybrid,Lahore,Individual,Automatic,5417,58.9
+Honda,Fit,2008,Used,Hybrid,Quetta,Dealer,Automatic,263383,4.5
+Honda,Fit,2017,Used,Hybrid,Rawalpindi,Dealer,Manual,74516,30.32
+Honda,Fit,2009,Used,Hybrid,Hyderabad,Dealer,Automatic,251501,5.54
+Honda,Fit,2015,Used,Hybrid,Peshawar,Showroom Certified,Manual,156526,24.19
+Honda,Fit,2022,Used,Hybrid,Gujranwala,Individual,Automatic,32547,46.37
+Honda,Fit,2020,Used,Hybrid,Lahore,Dealer,Manual,48367,39.81
+Honda,Fit,2012,Used,Hybrid,Multan,Dealer,Automatic,129861,18.98
+Honda,Fit,2018,Used,Hybrid,Rawalpindi,Individual,Automatic,79083,35.62
+Honda,Fit,2012,Used,Hybrid,Karachi,Individual,Manual,186893,13.92
+Honda,Fit,2022,Used,Hybrid,Multan,Individual,Manual,42195,42.06
+Honda,Accord,2022,Certified Pre-Owned,Petrol,Quetta,Dealer,Automatic,12858,108.93
+Honda,Accord,2009,Used,Petrol,Karachi,Showroom Certified,Automatic,154915,21.46
+Honda,Accord,2019,Used,Petrol,Faisalabad,Dealer,Manual,73302,75.64
+Honda,Accord,2013,Used,Hybrid,Gujranwala,Showroom Certified,Automatic,100530,54.76
+Honda,Accord,2011,Used,Petrol,Lahore,Individual,Automatic,164479,31.46
+Honda,Accord,2015,Used,Hybrid,Quetta,Showroom Certified,Automatic,93284,68.61
+Honda,Accord,2010,Used,Petrol,Lahore,Individual,Automatic,189878,22.23
+Honda,Accord,2022,Used,Petrol,Lahore,Dealer,Automatic,32759,103.2
+Honda,Accord,2026,Used,Hybrid,Peshawar,Individual,Manual,2000,127.15
+Honda,Accord,2013,Used,Hybrid,Lahore,Showroom Certified,Automatic,124310,54.69
+Honda,Accord,2015,Used,Hybrid,Gujranwala,Dealer,Automatic,135900,61.21
+Honda,Accord,2016,Used,Hybrid,Quetta,Showroom Certified,Automatic,103726,72.15
+Honda,Accord,2025,Used,Petrol,Gujranwala,Dealer,Automatic,13364,118.64
+Honda,Accord,2026,Used,Petrol,Rawalpindi,Individual,Manual,2000,114.77
+Honda,Accord,2016,Used,Hybrid,Multan,Showroom Certified,Manual,79394,70.06
+Honda,Accord,2013,Used,Petrol,Gujranwala,Showroom Certified,Automatic,107263,46.14
+Honda,Accord,2015,Used,Hybrid,Islamabad,Individual,Automatic,129994,62.89
+Honda,Accord,2018,Used,Petrol,Lahore,Showroom Certified,Manual,108372,71.07
+Kia,Sportage,2026,Used,Hybrid,Faisalabad,Individual,Manual,2000,115.58
+Kia,Sportage,2010,Used,Petrol,Gujranwala,Dealer,Automatic,126740,24.42
+Kia,Sportage,2014,Used,Petrol,Islamabad,Dealer,Manual,162580,38.54
+Kia,Sportage,2012,Used,Petrol,Gujranwala,Dealer,Automatic,166593,33.21
+Kia,Sportage,2019,Used,Hybrid,Karachi,Dealer,Manual,89488,77.44
+Kia,Sportage,2012,Used,Hybrid,Sialkot,Showroom Certified,Manual,207465,30.95
+Kia,Sportage,2025,Used,Petrol,Muzaffarabad,Individual,Manual,13402,97.55
+Kia,Sportage,2017,Used,Petrol,Muzaffarabad,Dealer,Manual,76096,59.48
+Kia,Sportage,2026,New,Petrol,Rawalpindi,Showroom Certified,Manual,1233,123.68
+Kia,Sportage,2023,Certified Pre-Owned,Petrol,Multan,Individual,Automatic,10099,101.68
+Kia,Sportage,2010,Used,Petrol,Lahore,Dealer,Automatic,218599,18.5
+Kia,Sportage,2010,Used,Petrol,Lahore,Individual,Manual,162057,20.12
+Kia,Sportage,2021,Used,Hybrid,Multan,Showroom Certified,Automatic,70670,96.16
+Kia,Sportage,2023,Used,Petrol,Sialkot,Individual,Automatic,35506,95.13
+Kia,Sportage,2009,Used,Petrol,Karachi,Individual,Automatic,165100,17.54
+Kia,Sportage,2020,Used,Petrol,Karachi,Dealer,Manual,52240,76.69
+Kia,Sportage,2023,Used,Petrol,Peshawar,Individual,Manual,32204,86.4
+Kia,Sportage,2018,Used,Petrol,Hyderabad,Showroom Certified,Automatic,72333,71.01
+Kia,Picanto,2025,Certified Pre-Owned,Petrol,Peshawar,Showroom Certified,Automatic,20567,52.55
+Kia,Picanto,2023,Certified Pre-Owned,Petrol,Karachi,Dealer,Automatic,28647,48.65
+Kia,Picanto,2023,Certified Pre-Owned,Petrol,Quetta,Dealer,Automatic,6686,48.41
+Kia,Picanto,2023,Used,Hybrid,Sialkot,Showroom Certified,Automatic,29437,50.01
+Kia,Picanto,2025,Used,Petrol,Lahore,Dealer,Automatic,10360,50.65
+Kia,Picanto,2016,Used,Petrol,Lahore,Individual,Manual,91968,24.96
+Kia,Picanto,2011,Used,Petrol,Peshawar,Showroom Certified,Manual,122142,12.37
+Kia,Picanto,2009,Used,Hybrid,Quetta,Dealer,Manual,234701,6.14
+Kia,Picanto,2015,Used,Petrol,Hyderabad,Individual,Automatic,121791,22.43
+Kia,Picanto,2024,Used,Petrol,Sialkot,Individual,Automatic,25163,46.68
+Kia,Picanto,2013,Used,Petrol,Lahore,Dealer,Automatic,192286,15.58
+Kia,Picanto,2021,Certified Pre-Owned,Petrol,Hyderabad,Individual,Automatic,14691,40.47
+Kia,Picanto,2025,Certified Pre-Owned,Hybrid,Hyderabad,Showroom Certified,Automatic,23101,58.93
+Kia,Picanto,2021,Certified Pre-Owned,Petrol,Muzaffarabad,Showroom Certified,Manual,14806,40.52
+Kia,Picanto,2011,Used,Petrol,Gujranwala,Dealer,Automatic,216554,11.46
+Kia,Picanto,2016,Used,Hybrid,Muzaffarabad,Dealer,Manual,103728,25.84
+Kia,Picanto,2016,Used,Hybrid,Peshawar,Dealer,Automatic,105223,29.82
+Kia,Picanto,2009,Used,Petrol,Lahore,Dealer,Automatic,222583,7.08
+Kia,Stonic,2017,Used,Hybrid,Quetta,Individual,Manual,88489,46.3
+Kia,Stonic,2015,Used,Hybrid,Faisalabad,Showroom Certified,Automatic,93586,43.02
+Kia,Stonic,2010,Used,Petrol,Hyderabad,Dealer,Automatic,142552,17.79
+Kia,Stonic,2019,Used,Petrol,Faisalabad,Showroom Certified,Automatic,95603,51.93
+Kia,Stonic,2012,Used,Petrol,Rawalpindi,Individual,Automatic,186954,21.66
+Kia,Stonic,2015,Used,Petrol,Hyderabad,Individual,Automatic,85228,36.28
+Kia,Stonic,2022,Used,Petrol,Lahore,Individual,Manual,49062,59.16
+Kia,Stonic,2022,Certified Pre-Owned,Petrol,Islamabad,Dealer,Automatic,36102,70.57
+Kia,Stonic,2010,Used,Hybrid,Islamabad,Showroom Certified,Automatic,154208,21.64
+Kia,Stonic,2014,Used,Petrol,Rawalpindi,Dealer,Manual,167140,26.97
+Kia,Stonic,2024,Certified Pre-Owned,Hybrid,Quetta,Individual,Automatic,5583,84.66
+Kia,Stonic,2008,Used,Petrol,Hyderabad,Showroom Certified,Manual,165208,7.42
+Kia,Stonic,2020,Used,Hybrid,Rawalpindi,Dealer,Automatic,83321,61.65
+Kia,Stonic,2024,Used,Petrol,Gujranwala,Showroom Certified,Automatic,20957,74.85
+Kia,Stonic,2019,Used,Petrol,Quetta,Individual,Automatic,81976,50.44
+Kia,Stonic,2018,Used,Petrol,Faisalabad,Showroom Certified,Automatic,119301,47.55
+Kia,Stonic,2017,Used,Petrol,Muzaffarabad,Dealer,Automatic,80214,45.2
+Kia,Stonic,2012,Used,Hybrid,Faisalabad,Dealer,Automatic,180734,25.49
+Kia,Sorento,2009,Used,Petrol,Hyderabad,Showroom Certified,Automatic,201835,19.04
+Kia,Sorento,2025,Used,Petrol,Faisalabad,Individual,Manual,14555,127.32
+Kia,Sorento,2025,New,Hybrid,Hyderabad,Dealer,Automatic,199,182.19
+Kia,Sorento,2025,Certified Pre-Owned,Petrol,Multan,Individual,Automatic,26996,142.93
+Kia,Sorento,2017,Used,Petrol,Faisalabad,Showroom Certified,Automatic,95881,81.8
+Kia,Sorento,2011,Used,Petrol,Rawalpindi,Showroom Certified,Automatic,165435,35.49
+Kia,Sorento,2020,Used,Hybrid,Islamabad,Individual,Automatic,68842,117.8
+Kia,Sorento,2018,Used,Hybrid,Multan,Showroom Certified,Automatic,84551,101.01
+Kia,Sorento,2010,Used,Petrol,Quetta,Individual,Automatic,178509,25.58
+Kia,Sorento,2016,Used,Petrol,Islamabad,Dealer,Manual,90703,71.54
+Kia,Sorento,2010,Used,Hybrid,Peshawar,Dealer,Manual,135528,33.77
+Kia,Sorento,2023,Used,Petrol,Multan,Individual,Manual,23348,115.08
+Kia,Sorento,2024,Certified Pre-Owned,Petrol,Hyderabad,Dealer,Automatic,5270,140.48
+Kia,Sorento,2011,Used,Petrol,Karachi,Individual,Automatic,155649,36.43
+Kia,Sorento,2017,Used,Petrol,Quetta,Individual,Automatic,98275,78.11
+Kia,Sorento,2023,Used,Hybrid,Rawalpindi,Individual,Automatic,26739,138.76
+Kia,Sorento,2012,Used,Petrol,Gujranwala,Individual,Manual,127174,39.35
+Kia,Sorento,2009,Used,Petrol,Muzaffarabad,Individual,Manual,175337,18.23
+Kia,Carnival,2009,Used,Petrol,Hyderabad,Individual,Automatic,211901,24.04
+Kia,Carnival,2020,Used,Petrol,Hyderabad,Individual,Automatic,50561,144.26
+Kia,Carnival,2008,Used,Petrol,Gujranwala,Dealer,Manual,175650,18.57
+Kia,Carnival,2012,Used,Petrol,Hyderabad,Showroom Certified,Manual,148976,56.04
+Kia,Carnival,2011,Used,Hybrid,Muzaffarabad,Individual,Automatic,200785,52.95
+Kia,Carnival,2024,Used,Hybrid,Islamabad,Individual,Automatic,20368,213.53
+Kia,Carnival,2014,Used,Hybrid,Rawalpindi,Individual,Automatic,151938,87.93
+Kia,Carnival,2010,Used,Hybrid,Karachi,Showroom Certified,Automatic,228825,42.4
+Kia,Carnival,2011,Used,Petrol,Faisalabad,Dealer,Automatic,214287,42.82
+Kia,Carnival,2011,Used,Petrol,Multan,Showroom Certified,Automatic,203982,45.47
+Kia,Carnival,2011,Used,Petrol,Islamabad,Showroom Certified,Automatic,123187,60.69
+Kia,Carnival,2018,Used,Hybrid,Faisalabad,Showroom Certified,Manual,81451,132.41
+Kia,Carnival,2018,Used,Hybrid,Sialkot,Dealer,Automatic,70972,144.38
+Kia,Carnival,2023,Used,Petrol,Islamabad,Showroom Certified,Automatic,37099,186.59
+Kia,Carnival,2013,Used,Hybrid,Quetta,Dealer,Manual,107612,79.48
+Kia,Carnival,2020,Used,Petrol,Hyderabad,Individual,Manual,80062,129.2
+Kia,Carnival,2023,Certified Pre-Owned,Hybrid,Karachi,Dealer,Automatic,31953,216.58
+Kia,Carnival,2008,Used,Petrol,Multan,Showroom Certified,Manual,230116,11.04
+Hyundai,Tucson,2011,Used,Petrol,Multan,Showroom Certified,Automatic,161195,29.73
+Hyundai,Tucson,2020,Used,Petrol,Quetta,Individual,Automatic,51689,81.1
+Hyundai,Tucson,2023,Used,Petrol,Multan,Individual,Automatic,42061,96.23
+Hyundai,Tucson,2016,Used,Petrol,Quetta,Dealer,Manual,78776,55.27
+Hyundai,Tucson,2015,Used,Hybrid,Sialkot,Individual,Manual,89003,56.49
+Hyundai,Tucson,2022,Certified Pre-Owned,Petrol,Peshawar,Dealer,Automatic,37595,97.75
+Hyundai,Tucson,2025,New,Petrol,Gujranwala,Individual,Manual,186,117.48
+Hyundai,Tucson,2022,Used,Petrol,Sialkot,Dealer,Automatic,40900,93.87
+Hyundai,Tucson,2023,Used,Hybrid,Karachi,Showroom Certified,Automatic,30674,116.93
+Hyundai,Tucson,2018,Used,Petrol,Gujranwala,Dealer,Manual,81308,65.06
+Hyundai,Tucson,2009,Used,Hybrid,Hyderabad,Showroom Certified,Automatic,241851,16.76
+Hyundai,Tucson,2011,Used,Petrol,Karachi,Dealer,Automatic,141107,30.75
+Hyundai,Tucson,2014,Used,Petrol,Lahore,Showroom Certified,Automatic,154510,47.76
+Hyundai,Tucson,2026,New,Hybrid,Muzaffarabad,Showroom Certified,Manual,922,141.57
+Hyundai,Tucson,2023,Certified Pre-Owned,Hybrid,Sialkot,Showroom Certified,Manual,8183,113.42
+Hyundai,Tucson,2013,Used,Petrol,Islamabad,Individual,Manual,164952,34.54
+Hyundai,Tucson,2018,Used,Hybrid,Muzaffarabad,Showroom Certified,Automatic,90246,81.11
+Hyundai,Tucson,2016,Used,Petrol,Sialkot,Individual,Automatic,104840,56.1
+Hyundai,Elantra,2024,Certified Pre-Owned,Petrol,Hyderabad,Showroom Certified,Manual,40901,82.57
+Hyundai,Elantra,2014,Used,Petrol,Multan,Showroom Certified,Manual,108874,34.9
+Hyundai,Elantra,2013,Used,Petrol,Karachi,Dealer,Manual,146629,30.01
+Hyundai,Elantra,2026,Used,Petrol,Lahore,Showroom Certified,Automatic,2000,97.4
+Hyundai,Elantra,2020,Used,Petrol,Faisalabad,Individual,Automatic,51539,66.04
+Hyundai,Elantra,2016,Used,Petrol,Faisalabad,Individual,Manual,85982,43.55
+Hyundai,Elantra,2009,Used,Hybrid,Muzaffarabad,Showroom Certified,Automatic,173232,18.17
+Hyundai,Elantra,2015,Used,Hybrid,Gujranwala,Showroom Certified,Automatic,143749,46.54
+Hyundai,Elantra,2009,Used,Hybrid,Quetta,Dealer,Automatic,245626,13.29
+Hyundai,Elantra,2009,Used,Petrol,Muzaffarabad,Dealer,Automatic,129153,17.71
+Hyundai,Elantra,2019,Used,Petrol,Rawalpindi,Dealer,Manual,92143,54.52
+Hyundai,Elantra,2010,Used,Petrol,Gujranwala,Individual,Manual,142437,17.01
+Hyundai,Elantra,2021,Certified Pre-Owned,Petrol,Muzaffarabad,Dealer,Automatic,22317,74.72
+Hyundai,Elantra,2022,Used,Petrol,Muzaffarabad,Individual,Automatic,34644,74.53
+Hyundai,Elantra,2017,Used,Petrol,Hyderabad,Dealer,Automatic,100612,50.98
+Hyundai,Elantra,2013,Used,Petrol,Gujranwala,Showroom Certified,Automatic,148259,32.26
+Hyundai,Elantra,2019,Used,Petrol,Multan,Dealer,Manual,64112,56.19
+Hyundai,Elantra,2014,Used,Hybrid,Quetta,Individual,Manual,175527,33.69
+Hyundai,Sonata,2019,Used,Petrol,Quetta,Dealer,Automatic,75897,88.45
+Hyundai,Sonata,2011,Used,Petrol,Gujranwala,Dealer,Automatic,155911,33.92
+Hyundai,Sonata,2024,Used,Petrol,Gujranwala,Individual,Automatic,15657,122.63
+Hyundai,Sonata,2013,Used,Petrol,Karachi,Individual,Manual,192233,38.5
+Hyundai,Sonata,2014,Used,Hybrid,Rawalpindi,Showroom Certified,Automatic,167845,60.61
+Hyundai,Sonata,2021,Used,Petrol,Sialkot,Showroom Certified,Automatic,72740,102.5
+Hyundai,Sonata,2010,Used,Petrol,Gujranwala,Individual,Automatic,128789,30.02
+Hyundai,Sonata,2015,Used,Hybrid,Sialkot,Showroom Certified,Automatic,157656,67.3
+Hyundai,Sonata,2018,Used,Petrol,Lahore,Showroom Certified,Manual,61013,82.36
+Hyundai,Sonata,2010,Used,Petrol,Karachi,Dealer,Manual,210715,21.64
+Hyundai,Sonata,2011,Used,Petrol,Karachi,Dealer,Manual,145106,33.31
+Hyundai,Sonata,2022,Used,Petrol,Islamabad,Showroom Certified,Automatic,54663,113.48
+Hyundai,Sonata,2020,Used,Petrol,Islamabad,Dealer,Manual,80854,89.82
+Hyundai,Sonata,2019,Used,Petrol,Gujranwala,Individual,Manual,102763,76.31
+Hyundai,Sonata,2008,Used,Hybrid,Gujranwala,Individual,Manual,212317,10.78
+Hyundai,Sonata,2019,Used,Petrol,Islamabad,Individual,Automatic,63616,91.17
+Hyundai,Sonata,2016,Used,Petrol,Muzaffarabad,Individual,Manual,89574,63.37
+Hyundai,Sonata,2025,Used,Petrol,Karachi,Individual,Automatic,9679,132.31
+Hyundai,Santro,2023,Used,Petrol,Faisalabad,Showroom Certified,Automatic,30535,16.39
+Hyundai,Santro,2014,Used,Hybrid,Muzaffarabad,Showroom Certified,Automatic,118600,9.0
+Hyundai,Santro,2026,New,Petrol,Peshawar,Individual,Automatic,1160,21.45
+Hyundai,Santro,2015,Used,Hybrid,Multan,Individual,Automatic,147316,9.99
+Hyundai,Santro,2018,Used,Hybrid,Multan,Dealer,Automatic,112673,13.15
+Hyundai,Santro,2011,Used,Petrol,Islamabad,Showroom Certified,Automatic,132274,4.93
+Hyundai,Santro,2010,Used,Petrol,Quetta,Individual,Manual,207291,4.5
+Hyundai,Santro,2026,Used,Petrol,Gujranwala,Dealer,Manual,2000,18.95
+Hyundai,Santro,2012,Used,Petrol,Hyderabad,Dealer,Manual,143410,4.52
+Hyundai,Santro,2024,Used,Petrol,Rawalpindi,Showroom Certified,Manual,20951,17.49
+Hyundai,Santro,2024,Certified Pre-Owned,Petrol,Muzaffarabad,Showroom Certified,Manual,15434,18.89
+Hyundai,Santro,2012,Used,Hybrid,Lahore,Individual,Automatic,182271,7.12
+Hyundai,Santro,2015,Used,Petrol,Lahore,Showroom Certified,Automatic,87686,9.21
+Hyundai,Santro,2019,Used,Hybrid,Lahore,Showroom Certified,Automatic,72874,15.09
+Hyundai,Santro,2024,Used,Petrol,Gujranwala,Showroom Certified,Manual,19102,16.29
+Hyundai,Santro,2020,Used,Petrol,Faisalabad,Dealer,Manual,61438,14.08
+Hyundai,Santro,2015,Used,Petrol,Sialkot,Dealer,Automatic,125100,9.77
+Hyundai,Santro,2008,Used,Petrol,Islamabad,Individual,Automatic,202747,4.5
+Hyundai,Porter,2016,Used,Diesel,Islamabad,Dealer,Manual,90863,30.72
+Hyundai,Porter,2011,Used,Petrol,Multan,Showroom Certified,Manual,186874,10.72
+Hyundai,Porter,2023,Used,Petrol,Lahore,Individual,Manual,35792,43.84
+Hyundai,Porter,2026,Certified Pre-Owned,Diesel,Muzaffarabad,Individual,Manual,38596,57.05
+Hyundai,Porter,2016,Used,Petrol,Muzaffarabad,Showroom Certified,Manual,144183,25.21
+Hyundai,Porter,2017,Used,Diesel,Sialkot,Showroom Certified,Manual,131439,32.19
+Hyundai,Porter,2023,Certified Pre-Owned,Diesel,Muzaffarabad,Individual,Manual,31920,51.03
+Hyundai,Porter,2024,Certified Pre-Owned,Petrol,Muzaffarabad,Showroom Certified,Manual,27457,49.45
+Hyundai,Porter,2020,Used,Diesel,Lahore,Individual,Manual,62345,41.04
+Hyundai,Porter,2024,Used,Diesel,Islamabad,Dealer,Manual,27397,54.46
+Hyundai,Porter,2009,Used,Diesel,Karachi,Dealer,Manual,239413,6.92
+Hyundai,Porter,2025,Used,Petrol,Gujranwala,Dealer,Manual,13311,49.61
+Hyundai,Porter,2009,Used,Petrol,Rawalpindi,Dealer,Manual,216449,6.26
+Hyundai,Porter,2020,Used,Diesel,Peshawar,Individual,Manual,60773,39.19
+Hyundai,Porter,2015,Used,Diesel,Faisalabad,Showroom Certified,Manual,157582,25.79
+Hyundai,Porter,2021,Certified Pre-Owned,Diesel,Muzaffarabad,Showroom Certified,Manual,5358,47.67
+Hyundai,Porter,2008,Used,Diesel,Hyderabad,Dealer,Manual,185629,5.56
+Hyundai,Porter,2011,Used,Petrol,Faisalabad,Showroom Certified,Manual,129912,13.79
+Daihatsu,Mira,2019,Used,Hybrid,Peshawar,Showroom Certified,Automatic,84623,32.87
+Daihatsu,Mira,2023,Certified Pre-Owned,Hybrid,Faisalabad,Showroom Certified,Automatic,41640,43.83
+Daihatsu,Mira,2020,Used,Petrol,Rawalpindi,Dealer,Manual,78110,28.21
+Daihatsu,Mira,2013,Used,Hybrid,Gujranwala,Showroom Certified,Automatic,107277,19.2
+Daihatsu,Mira,2009,Used,Petrol,Islamabad,Dealer,Automatic,147994,8.65
+Daihatsu,Mira,2021,Certified Pre-Owned,Petrol,Karachi,Showroom Certified,Automatic,22241,35.94
+Daihatsu,Mira,2020,Used,Hybrid,Quetta,Showroom Certified,Manual,86880,31.0
+Daihatsu,Mira,2009,Used,Petrol,Sialkot,Dealer,Manual,248078,4.5
+Daihatsu,Mira,2024,Certified Pre-Owned,Petrol,Islamabad,Showroom Certified,Manual,7202,39.31
+Daihatsu,Mira,2015,Used,Petrol,Faisalabad,Dealer,Automatic,136539,18.44
+Daihatsu,Mira,2020,Used,Petrol,Lahore,Showroom Certified,Manual,63245,29.99
+Daihatsu,Mira,2010,Used,Petrol,Faisalabad,Individual,Automatic,185951,7.93
+Daihatsu,Mira,2014,Used,Hybrid,Lahore,Dealer,Manual,130928,17.77
+Daihatsu,Mira,2024,Certified Pre-Owned,Petrol,Karachi,Showroom Certified,Automatic,9743,44.69
+Daihatsu,Mira,2025,Used,Hybrid,Sialkot,Individual,Manual,12706,42.59
+Daihatsu,Mira,2022,Used,Petrol,Karachi,Dealer,Automatic,56895,34.36
+Daihatsu,Mira,2015,Used,Petrol,Peshawar,Dealer,Automatic,138345,18.78
+Daihatsu,Mira,2008,Used,Petrol,Faisalabad,Individual,Automatic,229610,4.5
+Daihatsu,Move,2018,Used,Petrol,Multan,Dealer,Automatic,64561,24.93
+Daihatsu,Move,2026,Used,Petrol,Hyderabad,Individual,Automatic,2000,40.34
+Daihatsu,Move,2015,Used,Petrol,Rawalpindi,Individual,Automatic,154501,17.91
+Daihatsu,Move,2019,Used,Petrol,Karachi,Showroom Certified,Automatic,60689,30.08
+Daihatsu,Move,2023,Used,Petrol,Multan,Showroom Certified,Automatic,39695,35.57
+Daihatsu,Move,2026,Used,Petrol,Rawalpindi,Showroom Certified,Automatic,2000,41.73
+Daihatsu,Move,2024,Used,Petrol,Multan,Dealer,Manual,22174,35.64
+Daihatsu,Move,2013,Used,Petrol,Gujranwala,Dealer,Manual,142076,12.51
+Daihatsu,Move,2008,Used,Petrol,Muzaffarabad,Individual,Automatic,136595,4.93
+Daihatsu,Move,2016,Used,Petrol,Faisalabad,Dealer,Automatic,89036,22.39
+Daihatsu,Move,2018,Used,Hybrid,Rawalpindi,Dealer,Automatic,81955,28.87
+Daihatsu,Move,2019,Used,Hybrid,Sialkot,Individual,Automatic,71666,30.23
+Daihatsu,Move,2026,Used,Petrol,Peshawar,Dealer,Manual,2000,37.97
+Daihatsu,Move,2012,Used,Petrol,Peshawar,Dealer,Automatic,154663,11.28
+Daihatsu,Move,2024,Used,Hybrid,Faisalabad,Showroom Certified,Automatic,19735,43.98
+Daihatsu,Move,2009,Used,Petrol,Rawalpindi,Dealer,Automatic,178296,6.02
+Daihatsu,Move,2011,Used,Petrol,Multan,Dealer,Automatic,163108,10.26
+Daihatsu,Move,2016,Used,Hybrid,Multan,Showroom Certified,Automatic,100810,25.45
+Daihatsu,Cuore,2014,Used,Petrol,Faisalabad,Dealer,Manual,141916,6.01
+Daihatsu,Cuore,2024,Used,Petrol,Peshawar,Showroom Certified,Manual,26047,15.05
+Daihatsu,Cuore,2012,Used,CNG,Peshawar,Showroom Certified,Manual,196167,4.5
+Daihatsu,Cuore,2020,Used,Petrol,Karachi,Individual,Manual,83200,11.33
+Daihatsu,Cuore,2018,Used,Petrol,Hyderabad,Dealer,Manual,79012,10.43
+Daihatsu,Cuore,2020,Used,Hybrid,Multan,Showroom Certified,Manual,57206,13.93
+Daihatsu,Cuore,2022,Used,Petrol,Islamabad,Showroom Certified,Manual,35516,13.74
+Daihatsu,Cuore,2016,Used,Petrol,Rawalpindi,Individual,Manual,145532,7.4
+Daihatsu,Cuore,2011,Used,CNG,Gujranwala,Individual,Manual,119676,4.5
+Daihatsu,Cuore,2020,Used,Petrol,Karachi,Dealer,Manual,68579,12.44
+Daihatsu,Cuore,2010,Used,CNG,Faisalabad,Individual,Manual,198579,4.5
+Daihatsu,Cuore,2017,Used,Petrol,Islamabad,Showroom Certified,Manual,97413,10.54
+Daihatsu,Cuore,2008,Used,CNG,Multan,Dealer,Manual,139745,4.5
+Daihatsu,Cuore,2025,Used,Petrol,Muzaffarabad,Showroom Certified,Manual,8513,16.43
+Daihatsu,Cuore,2026,Used,Petrol,Sialkot,Showroom Certified,Manual,2000,16.71
+Daihatsu,Cuore,2010,Used,CNG,Peshawar,Dealer,Manual,173023,4.5
+Daihatsu,Cuore,2008,Used,Petrol,Multan,Dealer,Manual,135012,4.5
+Daihatsu,Cuore,2008,Used,CNG,Sialkot,Dealer,Manual,227848,4.5
+Daihatsu,Hijet,2021,Used,Petrol,Multan,Individual,Manual,59887,20.0
+Daihatsu,Hijet,2025,Certified Pre-Owned,Hybrid,Faisalabad,Individual,Automatic,30540,32.42
+Daihatsu,Hijet,2015,Used,Petrol,Quetta,Showroom Certified,Automatic,125120,13.65
+Daihatsu,Hijet,2016,Used,Petrol,Islamabad,Dealer,Automatic,105967,14.54
+Daihatsu,Hijet,2022,Used,Hybrid,Multan,Individual,Automatic,38164,25.77
+Daihatsu,Hijet,2025,New,Petrol,Islamabad,Showroom Certified,Automatic,209,34.69
+Daihatsu,Hijet,2008,Used,Petrol,Sialkot,Individual,Automatic,166429,4.5
+Daihatsu,Hijet,2017,Used,Hybrid,Sialkot,Showroom Certified,Automatic,120536,19.27
+Daihatsu,Hijet,2018,Used,Petrol,Faisalabad,Dealer,Automatic,64813,17.4
+Daihatsu,Hijet,2023,Certified Pre-Owned,Hybrid,Karachi,Showroom Certified,Automatic,21389,31.38
+Daihatsu,Hijet,2022,Certified Pre-Owned,Petrol,Hyderabad,Individual,Automatic,7196,25.61
+Daihatsu,Hijet,2014,Used,Petrol,Islamabad,Showroom Certified,Automatic,132554,13.09
+Daihatsu,Hijet,2025,Certified Pre-Owned,Petrol,Lahore,Showroom Certified,Automatic,24583,30.61
+Daihatsu,Hijet,2011,Used,Hybrid,Lahore,Individual,Automatic,139046,9.93
+Daihatsu,Hijet,2026,New,Petrol,Muzaffarabad,Showroom Certified,Automatic,497,35.27
+Daihatsu,Hijet,2012,Used,Petrol,Islamabad,Dealer,Automatic,143996,8.37
+Daihatsu,Hijet,2018,Used,Petrol,Multan,Showroom Certified,Automatic,115850,16.88
+Daihatsu,Hijet,2025,Certified Pre-Owned,Petrol,Quetta,Dealer,Manual,20248,28.35
+Daihatsu,Terios Kid,2022,Used,Hybrid,Hyderabad,Individual,Automatic,30640,32.12
+Daihatsu,Terios Kid,2009,Used,Hybrid,Faisalabad,Showroom Certified,Manual,189376,6.11
+Daihatsu,Terios Kid,2014,Used,Petrol,Hyderabad,Dealer,Automatic,141003,13.67
+Daihatsu,Terios Kid,2025,New,Petrol,Faisalabad,Dealer,Automatic,1087,40.62
+Daihatsu,Terios Kid,2022,Certified Pre-Owned,Hybrid,Islamabad,Individual,Manual,38158,32.86
+Daihatsu,Terios Kid,2019,Used,Petrol,Hyderabad,Individual,Automatic,93240,23.22
+Daihatsu,Terios Kid,2025,Certified Pre-Owned,Petrol,Faisalabad,Dealer,Manual,37607,33.07
+Daihatsu,Terios Kid,2018,Used,Petrol,Islamabad,Individual,Automatic,66627,23.61
+Daihatsu,Terios Kid,2014,Used,Petrol,Lahore,Showroom Certified,Automatic,99634,16.54
+Daihatsu,Terios Kid,2020,Used,Petrol,Multan,Individual,Automatic,74606,25.13
+Daihatsu,Terios Kid,2010,Used,Petrol,Sialkot,Individual,Manual,121570,7.27
+Daihatsu,Terios Kid,2009,Used,Hybrid,Hyderabad,Individual,Automatic,173518,7.24
+Daihatsu,Terios Kid,2016,Used,Petrol,Karachi,Individual,Automatic,114676,19.37
+Daihatsu,Terios Kid,2011,Used,Petrol,Peshawar,Individual,Manual,123887,7.98
+Daihatsu,Terios Kid,2015,Used,Petrol,Hyderabad,Showroom Certified,Manual,129527,14.8
+Daihatsu,Terios Kid,2011,Used,Petrol,Sialkot,Showroom Certified,Manual,198706,7.62
+Daihatsu,Terios Kid,2011,Used,Petrol,Peshawar,Showroom Certified,Manual,131266,8.61
+Daihatsu,Terios Kid,2013,Used,Hybrid,Multan,Showroom Certified,Automatic,149555,15.91
+Daihatsu,Cast,2018,Used,Hybrid,Peshawar,Showroom Certified,Manual,110691,28.47
+Daihatsu,Cast,2015,Used,Petrol,Gujranwala,Showroom Certified,Automatic,128959,20.39
+Daihatsu,Cast,2022,Used,Petrol,Muzaffarabad,Individual,Automatic,41912,36.74
+Daihatsu,Cast,2017,Used,Petrol,Multan,Individual,Automatic,67943,26.64
+Daihatsu,Cast,2016,Used,Petrol,Lahore,Dealer,Automatic,143933,22.46
+Daihatsu,Cast,2012,Used,Petrol,Faisalabad,Dealer,Automatic,132823,13.37
+Daihatsu,Cast,2020,Used,Petrol,Karachi,Showroom Certified,Manual,70607,31.1
+Daihatsu,Cast,2023,Certified Pre-Owned,Petrol,Quetta,Dealer,Manual,42763,37.19
+Daihatsu,Cast,2026,Used,Petrol,Peshawar,Dealer,Automatic,2000,47.85
+Daihatsu,Cast,2011,Used,Petrol,Quetta,Showroom Certified,Manual,210350,9.83
+Daihatsu,Cast,2020,Used,Petrol,Gujranwala,Showroom Certified,Automatic,47435,33.1
+Daihatsu,Cast,2024,Used,Hybrid,Muzaffarabad,Showroom Certified,Automatic,17297,48.39
+Daihatsu,Cast,2015,Used,Hybrid,Islamabad,Dealer,Automatic,118134,23.67
+Daihatsu,Cast,2026,Used,Hybrid,Peshawar,Showroom Certified,Manual,2000,48.62
+Daihatsu,Cast,2012,Used,Petrol,Peshawar,Showroom Certified,Automatic,155496,14.13
+Daihatsu,Cast,2025,Used,Petrol,Peshawar,Dealer,Automatic,9346,45.01
+Daihatsu,Cast,2026,New,Hybrid,Multan,Dealer,Automatic,1375,59.6
+Daihatsu,Cast,2019,Used,Petrol,Islamabad,Dealer,Automatic,83678,31.3
+Nissan,Dayz,2022,Used,Petrol,Quetta,Dealer,Automatic,43213,33.91
+Nissan,Dayz,2010,Used,Petrol,Muzaffarabad,Individual,Automatic,133484,10.2
+Nissan,Dayz,2017,Used,Petrol,Sialkot,Dealer,Automatic,68426,23.5
+Nissan,Dayz,2014,Used,Petrol,Gujranwala,Showroom Certified,Automatic,156601,17.33
+Nissan,Dayz,2025,Used,Petrol,Muzaffarabad,Showroom Certified,Automatic,8560,42.29
+Nissan,Dayz,2016,Used,Petrol,Hyderabad,Showroom Certified,Automatic,87773,22.12
+Nissan,Dayz,2022,Used,Hybrid,Faisalabad,Showroom Certified,Manual,30250,38.06
+Nissan,Dayz,2019,Used,Petrol,Quetta,Dealer,Automatic,97874,26.8
+Nissan,Dayz,2020,Used,Petrol,Sialkot,Showroom Certified,Automatic,67884,30.96
+Nissan,Dayz,2013,Used,Hybrid,Hyderabad,Individual,Manual,116890,14.9
+Nissan,Dayz,2024,Certified Pre-Owned,Hybrid,Islamabad,Individual,Manual,37108,42.25
+Nissan,Dayz,2019,Used,Petrol,Gujranwala,Dealer,Automatic,71157,29.03
+Nissan,Dayz,2016,Used,Petrol,Faisalabad,Individual,Manual,140900,17.39
+Nissan,Dayz,2020,Used,Petrol,Peshawar,Showroom Certified,Manual,74561,29.33
+Nissan,Dayz,2015,Used,Petrol,Faisalabad,Showroom Certified,Automatic,116930,19.45
+Nissan,Dayz,2025,New,Petrol,Gujranwala,Showroom Certified,Manual,1336,45.92
+Nissan,Dayz,2012,Used,Petrol,Islamabad,Showroom Certified,Automatic,137444,15.1
+Nissan,Dayz,2013,Used,Petrol,Multan,Individual,Automatic,128455,15.49
+Nissan,Clipper,2018,Used,Hybrid,Faisalabad,Dealer,Automatic,112807,21.46
+Nissan,Clipper,2016,Used,Petrol,Islamabad,Individual,Automatic,86396,15.28
+Nissan,Clipper,2016,Used,Petrol,Rawalpindi,Individual,Manual,120420,14.23
+Nissan,Clipper,2019,Used,Hybrid,Gujranwala,Showroom Certified,Automatic,56672,24.09
+Nissan,Clipper,2019,Used,Hybrid,Sialkot,Individual,Automatic,62158,22.25
+Nissan,Clipper,2015,Used,Petrol,Peshawar,Individual,Automatic,85158,15.16
+Nissan,Clipper,2014,Used,Petrol,Sialkot,Showroom Certified,Automatic,158199,12.16
+Nissan,Clipper,2018,Used,Petrol,Peshawar,Individual,Automatic,112006,18.23
+Nissan,Clipper,2020,Used,Hybrid,Hyderabad,Showroom Certified,Manual,77409,23.47
+Nissan,Clipper,2024,Used,Petrol,Karachi,Dealer,Manual,25561,27.06
+Nissan,Clipper,2009,Used,Petrol,Gujranwala,Dealer,Manual,239416,4.5
+Nissan,Clipper,2009,Used,Petrol,Faisalabad,Dealer,Automatic,198606,4.5
+Nissan,Clipper,2017,Used,Petrol,Islamabad,Dealer,Automatic,119723,16.93
+Nissan,Clipper,2009,Used,Petrol,Quetta,Dealer,Automatic,215469,4.5
+Nissan,Clipper,2024,Certified Pre-Owned,Petrol,Peshawar,Dealer,Automatic,43367,29.44
+Nissan,Clipper,2013,Used,Petrol,Karachi,Dealer,Automatic,141733,10.9
+Nissan,Clipper,2013,Used,Petrol,Karachi,Showroom Certified,Automatic,167541,10.9
+Nissan,Clipper,2019,Used,Hybrid,Gujranwala,Showroom Certified,Manual,56978,23.35
+Nissan,Note,2020,Used,Hybrid,Islamabad,Dealer,Automatic,69765,46.14
+Nissan,Note,2012,Used,Hybrid,Islamabad,Showroom Certified,Automatic,122023,20.82
+Nissan,Note,2017,Used,Hybrid,Faisalabad,Showroom Certified,Automatic,88392,35.62
+Nissan,Note,2012,Used,Hybrid,Muzaffarabad,Dealer,Automatic,205845,16.02
+Nissan,Note,2023,Used,Hybrid,Muzaffarabad,Dealer,Automatic,34728,53.54
+Nissan,Note,2026,Used,Hybrid,Muzaffarabad,Individual,Manual,2000,57.19
+Nissan,Note,2025,Used,Hybrid,Lahore,Individual,Automatic,13650,60.23
+Nissan,Note,2019,Used,Hybrid,Quetta,Showroom Certified,Automatic,54427,44.14
+Nissan,Note,2017,Used,Hybrid,Lahore,Individual,Automatic,89849,35.74
+Nissan,Note,2013,Used,Hybrid,Muzaffarabad,Showroom Certified,Automatic,113230,24.71
+Nissan,Note,2026,Certified Pre-Owned,Hybrid,Muzaffarabad,Dealer,Manual,34841,61.61
+Nissan,Note,2010,Used,Hybrid,Multan,Dealer,Automatic,212221,12.25
+Nissan,Note,2021,Used,Hybrid,Islamabad,Individual,Automatic,39934,49.46
+Nissan,Note,2016,Used,Hybrid,Gujranwala,Individual,Automatic,99690,32.18
+Nissan,Note,2009,Used,Hybrid,Quetta,Showroom Certified,Manual,141436,11.83
+Nissan,Note,2023,Used,Hybrid,Faisalabad,Dealer,Manual,36107,50.25
+Nissan,Note,2018,Used,Hybrid,Muzaffarabad,Dealer,Manual,75579,36.78
+Nissan,Note,2026,Used,Hybrid,Muzaffarabad,Individual,Automatic,2000,62.93
+Nissan,Juke,2014,Used,Petrol,Quetta,Individual,Automatic,90142,25.45
+Nissan,Juke,2014,Used,Hybrid,Lahore,Dealer,Automatic,161960,26.5
+Nissan,Juke,2014,Used,Petrol,Faisalabad,Dealer,Manual,91016,23.94
+Nissan,Juke,2017,Used,Petrol,Karachi,Showroom Certified,Automatic,87769,34.75
+Nissan,Juke,2020,Used,Petrol,Rawalpindi,Dealer,Automatic,77597,42.26
+Nissan,Juke,2023,Used,Petrol,Islamabad,Showroom Certified,Automatic,40438,53.34
+Nissan,Juke,2025,Used,Petrol,Faisalabad,Showroom Certified,Manual,13606,54.43
+Nissan,Juke,2018,Used,Petrol,Muzaffarabad,Showroom Certified,Automatic,93310,36.0
+Nissan,Juke,2019,Used,Petrol,Lahore,Dealer,Automatic,55976,42.24
+Nissan,Juke,2025,Used,Petrol,Hyderabad,Dealer,Automatic,10421,57.76
+Nissan,Juke,2016,Used,Hybrid,Multan,Dealer,Automatic,106040,34.85
+Nissan,Juke,2017,Used,Petrol,Karachi,Dealer,Automatic,82089,35.33
+Nissan,Juke,2014,Used,Hybrid,Lahore,Dealer,Manual,172201,24.88
+Nissan,Juke,2012,Used,Hybrid,Gujranwala,Dealer,Manual,124972,20.35
+Nissan,Juke,2012,Used,Petrol,Quetta,Individual,Manual,185795,13.23
+Nissan,Juke,2009,Used,Petrol,Faisalabad,Individual,Automatic,186069,8.55
+Nissan,Juke,2010,Used,Petrol,Gujranwala,Showroom Certified,Automatic,159994,13.09
+Nissan,Juke,2008,Used,Petrol,Rawalpindi,Dealer,Manual,212970,4.5
+Nissan,Sunny,2017,Used,Petrol,Quetta,Individual,Automatic,86173,13.05
+Nissan,Sunny,2013,Used,Petrol,Gujranwala,Showroom Certified,Manual,124179,7.34
+Nissan,Sunny,2025,Certified Pre-Owned,Petrol,Rawalpindi,Individual,Manual,14277,21.63
+Nissan,Sunny,2018,Used,Petrol,Lahore,Dealer,Automatic,92434,16.32
+Nissan,Sunny,2009,Used,Petrol,Peshawar,Dealer,Automatic,141005,4.5
+Nissan,Sunny,2026,Used,Petrol,Multan,Individual,Automatic,2000,25.1
+Nissan,Sunny,2025,New,Petrol,Hyderabad,Dealer,Automatic,953,26.67
+Nissan,Sunny,2017,Used,Hybrid,Rawalpindi,Individual,Automatic,113702,14.06
+Nissan,Sunny,2016,Used,Hybrid,Hyderabad,Showroom Certified,Automatic,143464,13.43
+Nissan,Sunny,2018,Used,Petrol,Sialkot,Individual,Automatic,87196,14.27
+Nissan,Sunny,2022,Used,Petrol,Muzaffarabad,Individual,Manual,38467,18.23
+Nissan,Sunny,2020,Used,Petrol,Gujranwala,Showroom Certified,Automatic,81789,16.54
+Nissan,Sunny,2017,Used,Hybrid,Peshawar,Individual,Manual,103460,14.14
+Nissan,Sunny,2025,New,Hybrid,Multan,Individual,Automatic,987,31.1
+Nissan,Sunny,2026,Used,Petrol,Hyderabad,Individual,Manual,2000,21.98
+Nissan,Sunny,2010,Used,Hybrid,Muzaffarabad,Showroom Certified,Automatic,208724,5.21
+Nissan,Sunny,2025,New,Petrol,Peshawar,Individual,Automatic,911,27.33
+Nissan,Sunny,2020,Used,Petrol,Rawalpindi,Individual,Automatic,59733,18.16
+MG,HS,2008,Used,Petrol,Gujranwala,Dealer,Automatic,237205,7.0
+MG,HS,2026,Certified Pre-Owned,Petrol,Quetta,Dealer,Manual,25748,115.99
+MG,HS,2021,Used,Petrol,Lahore,Showroom Certified,Manual,71816,87.13
+MG,HS,2020,Used,Petrol,Multan,Showroom Certified,Automatic,83143,85.32
+MG,HS,2008,Used,Petrol,Faisalabad,Individual,Automatic,229952,6.71
+MG,HS,2026,Certified Pre-Owned,Hybrid,Peshawar,Showroom Certified,Automatic,30086,141.26
+MG,HS,2013,Used,Petrol,Peshawar,Dealer,Manual,143799,37.96
+MG,HS,2012,Used,Petrol,Lahore,Individual,Automatic,135289,37.52
+MG,HS,2012,Used,Hybrid,Peshawar,Individual,Manual,180740,32.58
+MG,HS,2021,Used,Hybrid,Islamabad,Dealer,Manual,71009,95.13
+MG,HS,2025,Used,Hybrid,Lahore,Showroom Certified,Manual,9193,124.89
+MG,HS,2015,Used,Petrol,Gujranwala,Showroom Certified,Automatic,141250,52.58
+MG,HS,2009,Used,Petrol,Muzaffarabad,Dealer,Automatic,199939,16.75
+MG,HS,2010,Used,Petrol,Gujranwala,Individual,Automatic,137050,25.54
+MG,HS,2010,Used,Petrol,Quetta,Showroom Certified,Manual,149427,23.75
+MG,HS,2017,Used,Petrol,Lahore,Dealer,Manual,108880,61.21
+MG,HS,2023,Used,Petrol,Faisalabad,Individual,Automatic,29959,99.33
+MG,HS,2017,Used,Petrol,Quetta,Dealer,Automatic,116570,64.28
+MG,ZS,2026,New,Petrol,Sialkot,Individual,Automatic,597,97.23
+MG,ZS,2010,Used,Petrol,Islamabad,Showroom Certified,Automatic,222173,14.49
+MG,ZS,2016,Used,Petrol,Islamabad,Showroom Certified,Manual,76065,44.29
+MG,ZS,2022,Used,Petrol,Islamabad,Showroom Certified,Automatic,35261,74.47
+MG,ZS,2018,Used,Petrol,Islamabad,Dealer,Manual,119044,47.81
+MG,ZS,2021,Used,Hybrid,Quetta,Individual,Manual,46423,66.01
+MG,ZS,2019,Used,Petrol,Lahore,Individual,Automatic,55352,58.06
+MG,ZS,2023,Certified Pre-Owned,Petrol,Quetta,Showroom Certified,Automatic,39899,78.5
+MG,ZS,2016,Used,Hybrid,Faisalabad,Dealer,Automatic,85886,50.17
+MG,ZS,2018,Used,Petrol,Gujranwala,Showroom Certified,Automatic,117705,50.71
+MG,ZS,2021,Used,Petrol,Faisalabad,Dealer,Automatic,61952,65.31
+MG,ZS,2016,Used,Hybrid,Quetta,Showroom Certified,Automatic,124075,48.55
+MG,ZS,2026,Used,Petrol,Gujranwala,Individual,Automatic,2000,85.65
+MG,ZS,2010,Used,Petrol,Karachi,Showroom Certified,Manual,121435,19.03
+MG,ZS,2015,Used,Petrol,Lahore,Individual,Automatic,142333,37.97
+MG,ZS,2009,Used,Petrol,Quetta,Individual,Manual,247159,6.66
+MG,ZS,2011,Used,Petrol,Quetta,Showroom Certified,Automatic,122218,24.36
+MG,ZS,2013,Used,Petrol,Faisalabad,Dealer,Automatic,184860,27.52
+MG,ZS EV,2010,Used,Electric,Peshawar,Showroom Certified,Automatic,196653,21.58
+MG,ZS EV,2018,Used,Electric,Faisalabad,Individual,Automatic,75440,67.0
+MG,ZS EV,2018,Used,Electric,Faisalabad,Individual,Automatic,119757,63.53
+MG,ZS EV,2023,Used,Electric,Islamabad,Showroom Certified,Automatic,27015,102.01
+MG,ZS EV,2012,Used,Electric,Rawalpindi,Showroom Certified,Automatic,161766,33.73
+MG,ZS EV,2022,Used,Electric,Karachi,Showroom Certified,Automatic,33098,96.97
+MG,ZS EV,2022,Certified Pre-Owned,Electric,Quetta,Showroom Certified,Automatic,37617,96.78
+MG,ZS EV,2009,Used,Electric,Islamabad,Showroom Certified,Automatic,212237,14.92
+MG,ZS EV,2020,Used,Electric,Hyderabad,Dealer,Manual,70858,72.54
+MG,ZS EV,2020,Used,Electric,Gujranwala,Individual,Automatic,82982,75.02
+MG,ZS EV,2023,Certified Pre-Owned,Electric,Multan,Showroom Certified,Automatic,40081,102.52
+MG,ZS EV,2009,Used,Electric,Karachi,Dealer,Manual,208114,12.75
+MG,ZS EV,2018,Used,Electric,Faisalabad,Showroom Certified,Automatic,64827,70.38
+MG,ZS EV,2025,New,Electric,Rawalpindi,Dealer,Manual,786,116.46
+MG,ZS EV,2011,Used,Electric,Sialkot,Individual,Automatic,183444,25.98
+MG,ZS EV,2022,Used,Electric,Lahore,Showroom Certified,Automatic,34198,97.52
+MG,ZS EV,2015,Used,Electric,Gujranwala,Showroom Certified,Automatic,122861,51.0
+MG,ZS EV,2025,Used,Electric,Lahore,Dealer,Automatic,14749,109.99
+MG,5,2009,Used,Petrol,Quetta,Showroom Certified,Manual,179202,11.59
+MG,5,2025,New,Petrol,Lahore,Showroom Certified,Automatic,1186,103.59
+MG,5,2008,Used,Petrol,Hyderabad,Showroom Certified,Automatic,198614,7.47
+MG,5,2013,Used,Petrol,Sialkot,Showroom Certified,Automatic,159184,29.84
+MG,5,2026,New,Petrol,Muzaffarabad,Showroom Certified,Automatic,217,105.34
+MG,5,2014,Used,Hybrid,Karachi,Showroom Certified,Automatic,128359,43.64
+MG,5,2012,Used,Petrol,Muzaffarabad,Individual,Automatic,138766,26.19
+MG,5,2011,Used,Hybrid,Hyderabad,Dealer,Automatic,143313,27.15
+MG,5,2022,Certified Pre-Owned,Petrol,Karachi,Showroom Certified,Automatic,43141,80.13
+MG,5,2013,Used,Hybrid,Lahore,Individual,Automatic,99023,38.23
+MG,5,2010,Used,Petrol,Hyderabad,Dealer,Automatic,204808,15.74
+MG,5,2014,Used,Petrol,Sialkot,Dealer,Manual,102877,33.47
+MG,5,2013,Used,Petrol,Islamabad,Showroom Certified,Manual,157027,28.87
+MG,5,2010,Used,Petrol,Peshawar,Individual,Automatic,195262,15.48
+MG,5,2014,Used,Petrol,Multan,Showroom Certified,Manual,100575,35.06
+MG,5,2022,Used,Petrol,Rawalpindi,Individual,Automatic,49779,70.97
+MG,5,2023,Used,Petrol,Quetta,Dealer,Automatic,26094,76.61
+MG,5,2021,Certified Pre-Owned,Petrol,Hyderabad,Individual,Automatic,34697,71.95
+Changan,Alsvin,2013,Used,Petrol,Gujranwala,Individual,Automatic,112909,20.93
+Changan,Alsvin,2015,Used,Petrol,Rawalpindi,Showroom Certified,Automatic,142015,27.57
+Changan,Alsvin,2018,Used,Petrol,Rawalpindi,Individual,Automatic,73803,36.05
+Changan,Alsvin,2021,Used,Petrol,Sialkot,Showroom Certified,Automatic,51582,47.33
+Changan,Alsvin,2021,Certified Pre-Owned,Hybrid,Peshawar,Dealer,Automatic,44939,54.41
+Changan,Alsvin,2014,Used,Petrol,Multan,Individual,Automatic,146881,21.93
+Changan,Alsvin,2026,New,Petrol,Sialkot,Dealer,Automatic,279,70.45
+Changan,Alsvin,2018,Used,Petrol,Islamabad,Showroom Certified,Manual,73191,37.47
+Changan,Alsvin,2013,Used,Petrol,Peshawar,Showroom Certified,Automatic,153866,21.19
+Changan,Alsvin,2014,Used,Hybrid,Lahore,Showroom Certified,Automatic,143242,28.94
+Changan,Alsvin,2015,Used,Hybrid,Rawalpindi,Showroom Certified,Manual,102946,31.19
+Changan,Alsvin,2026,Used,Hybrid,Gujranwala,Individual,Manual,2000,62.72
+Changan,Alsvin,2020,Used,Petrol,Sialkot,Individual,Automatic,66567,41.2
+Changan,Alsvin,2008,Used,Hybrid,Islamabad,Dealer,Automatic,228576,5.82
+Changan,Alsvin,2010,Used,Petrol,Hyderabad,Dealer,Automatic,121911,15.01
+Changan,Alsvin,2026,New,Hybrid,Hyderabad,Dealer,Automatic,931,79.0
+Changan,Alsvin,2019,Used,Petrol,Karachi,Dealer,Manual,85407,38.55
+Changan,Alsvin,2018,Used,Petrol,Faisalabad,Showroom Certified,Automatic,91855,38.55
+Changan,Karvaan,2025,Certified Pre-Owned,Petrol,Lahore,Showroom Certified,Manual,10305,41.67
+Changan,Karvaan,2019,Used,Petrol,Multan,Dealer,Automatic,99118,26.64
+Changan,Karvaan,2019,Used,Petrol,Hyderabad,Individual,Manual,71737,23.61
+Changan,Karvaan,2018,Used,Petrol,Sialkot,Showroom Certified,Manual,74317,24.82
+Changan,Karvaan,2026,Used,Petrol,Multan,Dealer,Automatic,2000,41.81
+Changan,Karvaan,2021,Certified Pre-Owned,Petrol,Sialkot,Dealer,Automatic,9152,34.28
+Changan,Karvaan,2011,Used,Petrol,Muzaffarabad,Dealer,Automatic,165393,10.77
+Changan,Karvaan,2010,Used,Hybrid,Karachi,Dealer,Automatic,142602,11.93
+Changan,Karvaan,2017,Used,Petrol,Islamabad,Dealer,Automatic,132182,21.63
+Changan,Karvaan,2012,Used,Petrol,Quetta,Individual,Manual,157114,10.04
+Changan,Karvaan,2025,Used,Petrol,Rawalpindi,Individual,Automatic,10650,37.82
+Changan,Karvaan,2015,Used,Petrol,Muzaffarabad,Dealer,Automatic,151383,18.0
+Changan,Karvaan,2018,Used,Hybrid,Faisalabad,Showroom Certified,Automatic,89168,27.89
+Changan,Karvaan,2017,Used,Petrol,Sialkot,Dealer,Automatic,79092,24.51
+Changan,Karvaan,2009,Used,Petrol,Islamabad,Showroom Certified,Automatic,146413,8.63
+Changan,Karvaan,2025,Used,Petrol,Rawalpindi,Individual,Automatic,13794,37.77
+Changan,Karvaan,2018,Used,Hybrid,Multan,Individual,Automatic,94471,26.7
+Changan,Karvaan,2009,Used,Petrol,Multan,Dealer,Automatic,212358,5.15
+Changan,Oshan X7,2013,Used,Petrol,Peshawar,Dealer,Automatic,149530,43.52
+Changan,Oshan X7,2022,Used,Petrol,Hyderabad,Dealer,Manual,34681,94.45
+Changan,Oshan X7,2017,Used,Petrol,Hyderabad,Dealer,Manual,132948,59.97
+Changan,Oshan X7,2011,Used,Petrol,Quetta,Showroom Certified,Automatic,194809,27.84
+Changan,Oshan X7,2008,Used,Petrol,Multan,Individual,Automatic,189220,11.05
+Changan,Oshan X7,2014,Used,Petrol,Rawalpindi,Individual,Automatic,142508,46.74
+Changan,Oshan X7,2022,Used,Hybrid,Sialkot,Dealer,Automatic,58728,113.04
+Changan,Oshan X7,2024,Used,Petrol,Islamabad,Showroom Certified,Automatic,28626,120.45
+Changan,Oshan X7,2019,Used,Petrol,Multan,Dealer,Automatic,72770,82.07
+Changan,Oshan X7,2022,Used,Hybrid,Peshawar,Dealer,Manual,32627,105.91
+Changan,Oshan X7,2021,Used,Petrol,Rawalpindi,Dealer,Automatic,53032,95.15
+Changan,Oshan X7,2024,Used,Hybrid,Lahore,Dealer,Automatic,15991,133.12
+Changan,Oshan X7,2016,Used,Hybrid,Muzaffarabad,Individual,Manual,106088,63.66
+Changan,Oshan X7,2020,Used,Hybrid,Faisalabad,Showroom Certified,Automatic,58025,102.27
+Changan,Oshan X7,2025,Certified Pre-Owned,Petrol,Faisalabad,Showroom Certified,Automatic,5160,130.75
+Changan,Oshan X7,2023,Certified Pre-Owned,Hybrid,Sialkot,Showroom Certified,Automatic,23853,131.19
+Changan,Oshan X7,2008,Used,Petrol,Karachi,Showroom Certified,Automatic,151112,17.58
+Changan,Oshan X7,2026,Used,Hybrid,Karachi,Dealer,Manual,2000,135.78
+Changan,M9,2026,New,Petrol,Lahore,Individual,Manual,531,37.36
+Changan,M9,2012,Used,Petrol,Multan,Dealer,Automatic,142525,10.85
+Changan,M9,2019,Used,Petrol,Quetta,Individual,Manual,55057,21.01
+Changan,M9,2013,Used,Petrol,Multan,Dealer,Manual,172057,10.91
+Changan,M9,2017,Used,Petrol,Gujranwala,Showroom Certified,Automatic,85823,19.54
+Changan,M9,2012,Used,Petrol,Sialkot,Dealer,Automatic,106354,11.05
+Changan,M9,2013,Used,Petrol,Rawalpindi,Individual,Manual,107485,12.17
+Changan,M9,2025,Used,Petrol,Sialkot,Individual,Automatic,11442,31.79
+Changan,M9,2012,Used,Hybrid,Faisalabad,Showroom Certified,Automatic,201958,10.7
+Changan,M9,2022,Used,Petrol,Hyderabad,Dealer,Automatic,47929,26.81
+Changan,M9,2011,Used,Petrol,Rawalpindi,Dealer,Manual,137515,7.31
+Changan,M9,2012,Used,Hybrid,Karachi,Individual,Manual,208016,8.38
+Changan,M9,2023,Used,Petrol,Quetta,Showroom Certified,Automatic,23456,30.89
+Changan,M9,2023,Certified Pre-Owned,Petrol,Faisalabad,Showroom Certified,Automatic,21581,31.1
+Changan,M9,2011,Used,Petrol,Rawalpindi,Individual,Manual,200516,6.8
+Changan,M9,2008,Used,Petrol,Multan,Dealer,Manual,147255,4.5
+Changan,M9,2024,Used,Petrol,Muzaffarabad,Individual,Automatic,24194,30.98
+Changan,M9,2014,Used,Petrol,Lahore,Showroom Certified,Manual,176783,11.23
+Haval,H6,2014,Used,Hybrid,Hyderabad,Showroom Certified,Automatic,172842,62.91
+Haval,H6,2011,Used,Petrol,Peshawar,Individual,Automatic,132845,37.8
+Haval,H6,2021,Certified Pre-Owned,Petrol,Karachi,Showroom Certified,Automatic,25596,124.17
+Haval,H6,2019,Used,Petrol,Multan,Dealer,Automatic,89498,92.87
+Haval,H6,2017,Used,Petrol,Sialkot,Individual,Manual,98343,72.02
+Haval,H6,2017,Used,Hybrid,Karachi,Dealer,Automatic,133984,91.47
+Haval,H6,2019,Used,Hybrid,Karachi,Dealer,Manual,61913,103.59
+Haval,H6,2010,Used,Hybrid,Hyderabad,Showroom Certified,Automatic,134306,40.1
+Haval,H6,2013,Used,Petrol,Rawalpindi,Showroom Certified,Automatic,103809,56.58
+Haval,H6,2020,Used,Hybrid,Sialkot,Dealer,Manual,50524,108.9
+Haval,H6,2026,Used,Hybrid,Sialkot,Showroom Certified,Automatic,2000,168.3
+Haval,H6,2020,Used,Petrol,Sialkot,Individual,Automatic,89438,97.04
+Haval,H6,2023,Used,Petrol,Karachi,Showroom Certified,Automatic,36638,129.95
+Haval,H6,2010,Used,Petrol,Peshawar,Showroom Certified,Automatic,179776,28.89
+Haval,H6,2012,Used,Petrol,Quetta,Showroom Certified,Automatic,136789,46.49
+Haval,H6,2022,Certified Pre-Owned,Hybrid,Faisalabad,Showroom Certified,Manual,37630,131.26
+Haval,H6,2025,Used,Hybrid,Peshawar,Dealer,Automatic,7736,156.71
+Haval,H6,2020,Used,Petrol,Islamabad,Showroom Certified,Automatic,64915,108.57
+Haval,Jolion,2017,Used,Petrol,Peshawar,Individual,Automatic,127217,61.26
+Haval,Jolion,2020,Used,Petrol,Quetta,Dealer,Manual,66935,77.59
+Haval,Jolion,2025,Used,Petrol,Faisalabad,Dealer,Automatic,13907,114.42
+Haval,Jolion,2020,Used,Petrol,Multan,Individual,Automatic,72762,80.45
+Haval,Jolion,2009,Used,Petrol,Hyderabad,Showroom Certified,Automatic,143845,20.0
+Haval,Jolion,2018,Used,Hybrid,Multan,Dealer,Automatic,82834,81.32
+Haval,Jolion,2015,Used,Petrol,Karachi,Showroom Certified,Manual,102928,52.15
+Haval,Jolion,2017,Used,Petrol,Gujranwala,Dealer,Automatic,75226,66.55
+Haval,Jolion,2021,Used,Petrol,Hyderabad,Dealer,Automatic,71302,88.83
+Haval,Jolion,2018,Used,Hybrid,Muzaffarabad,Individual,Automatic,82664,80.69
+Haval,Jolion,2011,Used,Petrol,Sialkot,Showroom Certified,Automatic,190222,28.39
+Haval,Jolion,2018,Used,Petrol,Peshawar,Individual,Automatic,69997,71.7
+Haval,Jolion,2010,Used,Petrol,Faisalabad,Individual,Automatic,220845,17.76
+Haval,Jolion,2026,Certified Pre-Owned,Petrol,Multan,Dealer,Manual,11026,115.22
+Haval,Jolion,2024,Used,Petrol,Faisalabad,Showroom Certified,Manual,18146,103.25
+Haval,Jolion,2021,Used,Hybrid,Faisalabad,Showroom Certified,Automatic,49250,104.02
+Haval,Jolion,2025,New,Petrol,Sialkot,Individual,Manual,38,120.86
+Haval,Jolion,2022,Certified Pre-Owned,Hybrid,Hyderabad,Showroom Certified,Manual,39912,106.45
+Proton,Saga,2014,Used,Petrol,Islamabad,Showroom Certified,Automatic,122784,23.83
+Proton,Saga,2017,Used,Hybrid,Karachi,Showroom Certified,Automatic,124478,34.34
+Proton,Saga,2021,Certified Pre-Owned,Petrol,Quetta,Showroom Certified,Automatic,23811,44.93
+Proton,Saga,2015,Used,Petrol,Rawalpindi,Dealer,Automatic,91868,25.54
+Proton,Saga,2025,Used,Petrol,Faisalabad,Individual,Automatic,14292,50.16
+Proton,Saga,2016,Used,Petrol,Lahore,Showroom Certified,Manual,124400,25.79
+Proton,Saga,2008,Used,Petrol,Muzaffarabad,Dealer,Automatic,142469,7.96
+Proton,Saga,2021,Used,Petrol,Hyderabad,Individual,Automatic,62687,39.47
+Proton,Saga,2026,Used,Petrol,Karachi,Individual,Automatic,2000,55.96
+Proton,Saga,2018,Used,Hybrid,Hyderabad,Individual,Manual,79757,34.85
+Proton,Saga,2014,Used,Petrol,Faisalabad,Dealer,Automatic,102985,22.6
+Proton,Saga,2026,New,Petrol,Karachi,Dealer,Manual,1092,60.67
+Proton,Saga,2023,Used,Petrol,Sialkot,Showroom Certified,Automatic,44174,47.05
+Proton,Saga,2017,Used,Petrol,Quetta,Individual,Manual,68922,28.58
+Proton,Saga,2015,Used,Hybrid,Quetta,Showroom Certified,Automatic,103371,29.0
+Proton,Saga,2011,Used,Petrol,Peshawar,Individual,Automatic,172677,13.57
+Proton,Saga,2020,Used,Petrol,Karachi,Individual,Automatic,86737,37.56
+Proton,Saga,2013,Used,Petrol,Peshawar,Individual,Manual,186799,14.34
+Proton,X70,2010,Used,Hybrid,Hyderabad,Dealer,Automatic,218783,23.44
+Proton,X70,2018,Used,Petrol,Hyderabad,Dealer,Automatic,103043,66.52
+Proton,X70,2019,Used,Petrol,Hyderabad,Individual,Automatic,74595,72.76
+Proton,X70,2013,Used,Petrol,Peshawar,Individual,Automatic,158940,36.91
+Proton,X70,2018,Used,Petrol,Rawalpindi,Showroom Certified,Automatic,94548,69.18
+Proton,X70,2012,Used,Hybrid,Sialkot,Dealer,Automatic,193930,36.25
+Proton,X70,2012,Used,Petrol,Rawalpindi,Individual,Automatic,132371,33.79
+Proton,X70,2013,Used,Hybrid,Rawalpindi,Individual,Manual,135865,41.4
+Proton,X70,2025,Used,Hybrid,Faisalabad,Showroom Certified,Automatic,14301,124.14
+Proton,X70,2009,Used,Hybrid,Faisalabad,Individual,Manual,178631,16.04
+Proton,X70,2019,Used,Petrol,Hyderabad,Showroom Certified,Automatic,61431,76.17
+Proton,X70,2022,Used,Petrol,Rawalpindi,Individual,Manual,44824,83.09
+Proton,X70,2016,Used,Hybrid,Islamabad,Dealer,Automatic,96597,68.15
+Proton,X70,2014,Used,Petrol,Quetta,Individual,Manual,179568,35.47
+Proton,X70,2021,Used,Petrol,Muzaffarabad,Dealer,Automatic,38578,87.35
+Proton,X70,2019,Used,Hybrid,Lahore,Dealer,Automatic,83102,84.37
+Proton,X70,2018,Used,Hybrid,Rawalpindi,Showroom Certified,Manual,118463,69.26
+Proton,X70,2021,Used,Petrol,Lahore,Individual,Manual,47108,79.45
+Mitsubishi,Ek Wagon,2015,Used,Petrol,Quetta,Showroom Certified,Manual,121351,16.41
+Mitsubishi,Ek Wagon,2009,Used,Hybrid,Peshawar,Showroom Certified,Automatic,128183,8.16
+Mitsubishi,Ek Wagon,2025,New,Petrol,Gujranwala,Dealer,Automatic,367,43.42
+Mitsubishi,Ek Wagon,2022,Certified Pre-Owned,Hybrid,Faisalabad,Individual,Automatic,25795,35.65
+Mitsubishi,Ek Wagon,2012,Used,Petrol,Multan,Dealer,Manual,157417,9.44
+Mitsubishi,Ek Wagon,2016,Used,Petrol,Multan,Dealer,Manual,120969,18.01
+Mitsubishi,Ek Wagon,2018,Used,Hybrid,Gujranwala,Showroom Certified,Automatic,104212,26.39
+Mitsubishi,Ek Wagon,2022,Certified Pre-Owned,Petrol,Islamabad,Individual,Automatic,14740,33.37
+Mitsubishi,Ek Wagon,2013,Used,Hybrid,Sialkot,Individual,Automatic,166331,14.05
+Mitsubishi,Ek Wagon,2025,Used,Petrol,Multan,Individual,Automatic,13843,35.05
+Mitsubishi,Ek Wagon,2017,Used,Petrol,Gujranwala,Dealer,Manual,79694,19.89
+Mitsubishi,Ek Wagon,2026,New,Petrol,Karachi,Individual,Automatic,8,45.37
+Mitsubishi,Ek Wagon,2011,Used,Petrol,Quetta,Showroom Certified,Automatic,212328,7.31
+Mitsubishi,Ek Wagon,2019,Used,Petrol,Islamabad,Individual,Automatic,83492,23.94
+Mitsubishi,Ek Wagon,2023,Used,Petrol,Lahore,Showroom Certified,Automatic,43992,34.34
+Mitsubishi,Ek Wagon,2022,Certified Pre-Owned,Petrol,Lahore,Showroom Certified,Automatic,42300,33.51
+Mitsubishi,Ek Wagon,2009,Used,Hybrid,Peshawar,Dealer,Automatic,222334,4.87
+Mitsubishi,Ek Wagon,2020,Used,Petrol,Peshawar,Dealer,Automatic,49013,26.76
+Mitsubishi,Pajero,2012,Used,Petrol,Hyderabad,Dealer,Automatic,117663,35.47
+Mitsubishi,Pajero,2012,Used,Diesel,Gujranwala,Individual,Automatic,142699,35.95
+Mitsubishi,Pajero,2020,Used,Petrol,Peshawar,Dealer,Automatic,66439,76.0
+Mitsubishi,Pajero,2021,Used,Petrol,Quetta,Individual,Automatic,40985,81.05
+Mitsubishi,Pajero,2012,Used,Diesel,Sialkot,Dealer,Automatic,202720,31.22
+Mitsubishi,Pajero,2023,Certified Pre-Owned,Petrol,Gujranwala,Dealer,Automatic,13374,98.09
+Mitsubishi,Pajero,2009,Used,Diesel,Karachi,Showroom Certified,Manual,197751,16.18
+Mitsubishi,Pajero,2011,Used,Petrol,Faisalabad,Showroom Certified,Automatic,164773,25.93
+Mitsubishi,Pajero,2024,Certified Pre-Owned,Diesel,Peshawar,Individual,Automatic,35335,108.95
+Mitsubishi,Pajero,2017,Used,Petrol,Sialkot,Showroom Certified,Manual,88691,57.03
+Mitsubishi,Pajero,2018,Used,Diesel,Islamabad,Individual,Automatic,118003,70.93
+Mitsubishi,Pajero,2016,Used,Diesel,Gujranwala,Individual,Automatic,140371,55.05
+Mitsubishi,Pajero,2011,Used,Petrol,Hyderabad,Dealer,Automatic,113996,31.02
+Mitsubishi,Pajero,2023,Certified Pre-Owned,Petrol,Karachi,Individual,Automatic,28640,97.49
+Mitsubishi,Pajero,2014,Used,Diesel,Rawalpindi,Individual,Manual,100072,44.41
+Mitsubishi,Pajero,2012,Used,Petrol,Gujranwala,Individual,Manual,173222,25.15
+Mitsubishi,Pajero,2022,Certified Pre-Owned,Diesel,Islamabad,Individual,Automatic,32648,103.25
+Mitsubishi,Pajero,2022,Used,Petrol,Rawalpindi,Individual,Manual,44144,77.96
+Mitsubishi,Lancer,2020,Used,Petrol,Quetta,Showroom Certified,Automatic,47291,19.24
+Mitsubishi,Lancer,2021,Used,Petrol,Sialkot,Dealer,Automatic,65140,19.78
+Mitsubishi,Lancer,2026,Used,Hybrid,Hyderabad,Individual,Automatic,2000,29.45
+Mitsubishi,Lancer,2021,Used,Petrol,Peshawar,Dealer,Manual,58247,17.46
+Mitsubishi,Lancer,2019,Used,Hybrid,Islamabad,Dealer,Automatic,76037,20.74
+Mitsubishi,Lancer,2023,Certified Pre-Owned,Petrol,Quetta,Dealer,Manual,20211,23.33
+Mitsubishi,Lancer,2022,Certified Pre-Owned,Hybrid,Quetta,Showroom Certified,Automatic,24227,26.73
+Mitsubishi,Lancer,2023,Used,Petrol,Hyderabad,Showroom Certified,Automatic,41501,22.02
+Mitsubishi,Lancer,2023,Certified Pre-Owned,Petrol,Sialkot,Individual,Manual,18073,22.62
+Mitsubishi,Lancer,2023,Certified Pre-Owned,Petrol,Multan,Dealer,Automatic,18725,23.82
+Mitsubishi,Lancer,2013,Used,Petrol,Multan,Dealer,Automatic,114534,8.77
+Mitsubishi,Lancer,2015,Used,Petrol,Faisalabad,Dealer,Automatic,92456,13.1
+Mitsubishi,Lancer,2009,Used,Petrol,Hyderabad,Showroom Certified,Automatic,225687,4.5
+Mitsubishi,Lancer,2011,Used,Hybrid,Karachi,Individual,Automatic,191970,7.85
+Mitsubishi,Lancer,2011,Used,Petrol,Karachi,Individual,Manual,205156,5.35
+Mitsubishi,Lancer,2014,Used,Petrol,Faisalabad,Showroom Certified,Manual,171988,8.87
+Mitsubishi,Lancer,2024,Used,Petrol,Multan,Dealer,Manual,28057,22.91
+Mitsubishi,Lancer,2011,Used,Hybrid,Lahore,Individual,Automatic,207966,7.67
+Mitsubishi,Mirage,2023,Certified Pre-Owned,Petrol,Faisalabad,Dealer,Automatic,38097,36.2
+Mitsubishi,Mirage,2021,Used,Petrol,Peshawar,Individual,Manual,62437,26.01
+Mitsubishi,Mirage,2021,Used,Hybrid,Quetta,Dealer,Manual,52849,32.31
+Mitsubishi,Mirage,2022,Certified Pre-Owned,Petrol,Multan,Dealer,Automatic,5651,34.58
+Mitsubishi,Mirage,2013,Used,Hybrid,Quetta,Showroom Certified,Automatic,139822,15.51
+Mitsubishi,Mirage,2026,New,Petrol,Peshawar,Showroom Certified,Automatic,1293,47.57
+Mitsubishi,Mirage,2017,Used,Petrol,Lahore,Dealer,Automatic,116204,23.08
+Mitsubishi,Mirage,2012,Used,Hybrid,Rawalpindi,Showroom Certified,Manual,178530,12.21
+Mitsubishi,Mirage,2022,Used,Hybrid,Faisalabad,Individual,Automatic,56630,33.84
+Mitsubishi,Mirage,2018,Used,Petrol,Gujranwala,Dealer,Manual,83399,21.39
+Mitsubishi,Mirage,2024,Used,Petrol,Lahore,Showroom Certified,Automatic,22820,38.16
+Mitsubishi,Mirage,2015,Used,Petrol,Peshawar,Showroom Certified,Manual,151158,14.8
+Mitsubishi,Mirage,2009,Used,Petrol,Gujranwala,Dealer,Manual,234801,4.5
+Mitsubishi,Mirage,2011,Used,Petrol,Multan,Individual,Automatic,162982,10.17
+Mitsubishi,Mirage,2026,Used,Petrol,Faisalabad,Dealer,Automatic,2000,40.53
+Mitsubishi,Mirage,2026,Used,Petrol,Multan,Showroom Certified,Automatic,2000,41.11
+Mitsubishi,Mirage,2019,Used,Petrol,Peshawar,Dealer,Manual,76351,22.87
+Mitsubishi,Mirage,2009,Used,Petrol,Rawalpindi,Dealer,Automatic,181673,4.73
+FAW,V2,2024,Used,Hybrid,Muzaffarabad,Dealer,Automatic,23384,27.32
+FAW,V2,2022,Used,Hybrid,Islamabad,Showroom Certified,Automatic,58434,24.1
+FAW,V2,2022,Certified Pre-Owned,Petrol,Rawalpindi,Dealer,Manual,38632,20.79
+FAW,V2,2013,Used,Petrol,Muzaffarabad,Dealer,Automatic,189546,7.32
+FAW,V2,2019,Used,Petrol,Islamabad,Individual,Manual,82517,15.66
+FAW,V2,2019,Used,Hybrid,Islamabad,Individual,Automatic,68421,20.6
+FAW,V2,2021,Certified Pre-Owned,Petrol,Islamabad,Showroom Certified,Automatic,24999,22.72
+FAW,V2,2011,Used,Petrol,Peshawar,Dealer,Automatic,174097,6.44
+FAW,V2,2026,Certified Pre-Owned,Hybrid,Muzaffarabad,Individual,Manual,29727,28.66
+FAW,V2,2024,Used,Hybrid,Hyderabad,Dealer,Automatic,26425,25.95
+FAW,V2,2021,Used,Petrol,Lahore,Showroom Certified,Manual,71259,20.05
+FAW,V2,2016,Used,Petrol,Lahore,Showroom Certified,Manual,123443,12.85
+FAW,V2,2017,Used,Petrol,Gujranwala,Individual,Manual,105370,12.2
+FAW,V2,2025,Certified Pre-Owned,Petrol,Gujranwala,Individual,Automatic,42371,24.67
+FAW,V2,2025,New,Petrol,Rawalpindi,Showroom Certified,Automatic,38,30.88
+FAW,V2,2026,Used,Hybrid,Lahore,Dealer,Manual,2000,29.45
+FAW,V2,2008,Used,Petrol,Lahore,Showroom Certified,Automatic,180894,4.5
+FAW,V2,2016,Used,Petrol,Islamabad,Dealer,Manual,81826,12.2
+FAW,Carrier,2016,Used,Petrol,Faisalabad,Dealer,Manual,132622,10.62
+FAW,Carrier,2009,Used,Petrol,Islamabad,Individual,Manual,205845,4.5
+FAW,Carrier,2017,Used,Petrol,Islamabad,Dealer,Manual,93820,13.12
+FAW,Carrier,2016,Used,Petrol,Lahore,Individual,Manual,103163,10.19
+FAW,Carrier,2026,New,Hybrid,Karachi,Dealer,Manual,1041,27.72
+FAW,Carrier,2022,Used,Petrol,Peshawar,Showroom Certified,Manual,31963,17.17
+FAW,Carrier,2008,Used,Petrol,Rawalpindi,Showroom Certified,Manual,171336,4.5
+FAW,Carrier,2012,Used,Hybrid,Sialkot,Individual,Manual,136984,8.09
+FAW,Carrier,2024,Certified Pre-Owned,Petrol,Gujranwala,Individual,Manual,14330,20.87
+FAW,Carrier,2025,Used,Petrol,Lahore,Dealer,Manual,11663,22.31
+FAW,Carrier,2017,Used,Petrol,Lahore,Individual,Manual,111581,12.65
+FAW,Carrier,2023,Certified Pre-Owned,Hybrid,Multan,Showroom Certified,Manual,21442,21.64
+FAW,Carrier,2024,Certified Pre-Owned,Petrol,Faisalabad,Individual,Manual,15578,19.92
+FAW,Carrier,2011,Used,Petrol,Peshawar,Individual,Manual,205931,4.5
+FAW,Carrier,2018,Used,Petrol,Quetta,Dealer,Manual,113035,13.53
+FAW,Carrier,2022,Certified Pre-Owned,Petrol,Rawalpindi,Dealer,Manual,26078,19.56
+FAW,Carrier,2018,Used,Petrol,Quetta,Individual,Manual,60952,13.24
+FAW,Carrier,2008,Used,Petrol,Peshawar,Showroom Certified,Manual,256695,4.5
+FAW,X-PV,2023,Used,Petrol,Lahore,Showroom Certified,Manual,34607,20.54
+FAW,X-PV,2011,Used,Hybrid,Multan,Dealer,Manual,152211,5.82
+FAW,X-PV,2008,Used,Petrol,Sialkot,Individual,Automatic,151843,4.5
+FAW,X-PV,2008,Used,Petrol,Karachi,Showroom Certified,Automatic,237386,4.5
+FAW,X-PV,2015,Used,Hybrid,Lahore,Dealer,Automatic,101826,13.49
+FAW,X-PV,2014,Used,Hybrid,Faisalabad,Showroom Certified,Automatic,90642,12.33
+FAW,X-PV,2013,Used,Petrol,Muzaffarabad,Individual,Automatic,151299,8.8
+FAW,X-PV,2012,Used,Petrol,Hyderabad,Dealer,Manual,132260,6.21
+FAW,X-PV,2008,Used,Petrol,Gujranwala,Dealer,Manual,268913,4.5
+FAW,X-PV,2021,Used,Petrol,Peshawar,Dealer,Automatic,72865,17.89
+FAW,X-PV,2024,Used,Petrol,Rawalpindi,Individual,Manual,20422,19.95
+FAW,X-PV,2021,Used,Hybrid,Multan,Individual,Automatic,49359,21.71
+FAW,X-PV,2008,Used,Petrol,Peshawar,Individual,Manual,268685,4.5
+FAW,X-PV,2014,Used,Petrol,Quetta,Showroom Certified,Automatic,104803,9.61
+FAW,X-PV,2023,Used,Petrol,Rawalpindi,Individual,Automatic,23040,20.99
+FAW,X-PV,2018,Used,Petrol,Rawalpindi,Individual,Manual,109951,13.68
+FAW,X-PV,2022,Used,Petrol,Lahore,Individual,Automatic,48760,19.85
+FAW,X-PV,2010,Used,Petrol,Lahore,Dealer,Automatic,213917,4.58
+Prince,Pearl,2021,Certified Pre-Owned,Petrol,Peshawar,Dealer,Automatic,8656,20.98
+Prince,Pearl,2021,Certified Pre-Owned,Petrol,Peshawar,Dealer,Automatic,44293,21.97
+Prince,Pearl,2011,Used,Petrol,Gujranwala,Dealer,Automatic,150706,6.92
+Prince,Pearl,2011,Used,Petrol,Rawalpindi,Showroom Certified,Manual,124052,5.79
+Prince,Pearl,2024,Certified Pre-Owned,Hybrid,Muzaffarabad,Dealer,Manual,32591,25.3
+Prince,Pearl,2012,Used,Petrol,Faisalabad,Showroom Certified,Automatic,188687,7.19
+Prince,Pearl,2019,Used,Petrol,Sialkot,Dealer,Automatic,68837,17.7
+Prince,Pearl,2017,Used,Petrol,Muzaffarabad,Showroom Certified,Manual,92396,14.21
+Prince,Pearl,2009,Used,Petrol,Multan,Individual,Automatic,157766,5.29
+Prince,Pearl,2014,Used,Petrol,Quetta,Dealer,Automatic,160673,10.43
+Prince,Pearl,2022,Used,Petrol,Faisalabad,Dealer,Manual,39934,19.39
+Prince,Pearl,2011,Used,Petrol,Rawalpindi,Individual,Automatic,163608,6.61
+Prince,Pearl,2015,Used,Petrol,Sialkot,Showroom Certified,Automatic,120989,12.79
+Prince,Pearl,2018,Used,Hybrid,Peshawar,Individual,Automatic,108436,18.05
+Prince,Pearl,2008,Used,Petrol,Lahore,Showroom Certified,Automatic,183980,4.5
+Prince,Pearl,2017,Used,Petrol,Lahore,Individual,Automatic,97227,14.05
+Prince,Pearl,2013,Used,Petrol,Islamabad,Dealer,Manual,118847,9.9
+Prince,Pearl,2015,Used,Petrol,Faisalabad,Individual,Automatic,97229,10.89
+Prince,K07,2012,Used,Petrol,Rawalpindi,Dealer,Automatic,144786,8.36
+Prince,K07,2019,Used,Petrol,Muzaffarabad,Dealer,Manual,94998,17.44
+Prince,K07,2010,Used,Petrol,Rawalpindi,Showroom Certified,Automatic,134219,6.13
+Prince,K07,2019,Used,Hybrid,Rawalpindi,Individual,Manual,69192,19.5
+Prince,K07,2026,New,Petrol,Multan,Individual,Automatic,1096,31.0
+Prince,K07,2016,Used,Hybrid,Hyderabad,Individual,Automatic,140463,15.71
+Prince,K07,2010,Used,Hybrid,Gujranwala,Dealer,Manual,140092,6.46
+Prince,K07,2022,Certified Pre-Owned,Hybrid,Sialkot,Dealer,Manual,29502,24.54
+Prince,K07,2020,Used,Petrol,Rawalpindi,Individual,Automatic,73714,19.13
+Prince,K07,2015,Used,Petrol,Peshawar,Showroom Certified,Automatic,115161,12.2
+Prince,K07,2019,Used,Petrol,Karachi,Dealer,Automatic,65862,19.07
+Prince,K07,2019,Used,Petrol,Gujranwala,Showroom Certified,Automatic,64584,18.63
+Prince,K07,2022,Used,Hybrid,Faisalabad,Dealer,Automatic,42268,24.42
+Prince,K07,2022,Certified Pre-Owned,Petrol,Faisalabad,Showroom Certified,Automatic,9973,25.09
+Prince,K07,2010,Used,Petrol,Karachi,Individual,Automatic,214304,4.5
+Prince,K07,2025,New,Petrol,Faisalabad,Showroom Certified,Automatic,402,32.7
+Prince,K07,2016,Used,Petrol,Hyderabad,Showroom Certified,Manual,89298,14.55
+Prince,K07,2008,Used,Petrol,Peshawar,Dealer,Automatic,238960,4.5
+DFSK,Glory 580 Pro,2008,Used,Petrol,Rawalpindi,Individual,Automatic,198720,8.35
+DFSK,Glory 580 Pro,2014,Used,Hybrid,Sialkot,Dealer,Manual,132699,39.12
+DFSK,Glory 580 Pro,2018,Used,Hybrid,Peshawar,Individual,Manual,110748,55.13
+DFSK,Glory 580 Pro,2025,New,Petrol,Hyderabad,Individual,Automatic,284,101.18
+DFSK,Glory 580 Pro,2019,Used,Hybrid,Quetta,Dealer,Automatic,70340,69.49
+DFSK,Glory 580 Pro,2025,Used,Petrol,Islamabad,Dealer,Automatic,11756,91.82
+DFSK,Glory 580 Pro,2026,Used,Hybrid,Gujranwala,Dealer,Automatic,2000,104.14
+DFSK,Glory 580 Pro,2011,Used,Hybrid,Faisalabad,Individual,Manual,149494,23.35
+DFSK,Glory 580 Pro,2025,New,Hybrid,Islamabad,Individual,Automatic,1411,115.61
+DFSK,Glory 580 Pro,2020,Used,Petrol,Quetta,Showroom Certified,Automatic,57771,66.16
+DFSK,Glory 580 Pro,2009,Used,Petrol,Multan,Dealer,Automatic,174503,13.61
+DFSK,Glory 580 Pro,2011,Used,Hybrid,Hyderabad,Individual,Automatic,127027,28.11
+DFSK,Glory 580 Pro,2014,Used,Petrol,Peshawar,Showroom Certified,Automatic,101693,40.11
+DFSK,Glory 580 Pro,2013,Used,Petrol,Rawalpindi,Showroom Certified,Manual,156361,29.32
+DFSK,Glory 580 Pro,2022,Certified Pre-Owned,Petrol,Karachi,Dealer,Automatic,5487,83.95
+DFSK,Glory 580 Pro,2015,Used,Hybrid,Sialkot,Showroom Certified,Automatic,125883,47.14
+DFSK,Glory 580 Pro,2010,Used,Hybrid,Hyderabad,Showroom Certified,Automatic,154549,24.13
+DFSK,Glory 580 Pro,2020,Used,Petrol,Rawalpindi,Individual,Automatic,72586,64.42
+Audi,A3,2021,Used,Petrol,Muzaffarabad,Individual,Manual,71656,86.25
+Audi,A3,2009,Used,Petrol,Quetta,Showroom Certified,Automatic,158061,21.06
+Audi,A3,2010,Used,Petrol,Peshawar,Showroom Certified,Automatic,203765,22.07
+Audi,A3,2019,Used,Petrol,Multan,Dealer,Manual,56518,79.32
+Audi,A3,2016,Used,Petrol,Lahore,Individual,Automatic,90552,67.35
+Audi,A3,2022,Used,Petrol,Lahore,Individual,Automatic,52378,103.83
+Audi,A3,2012,Used,Hybrid,Sialkot,Individual,Automatic,139346,43.51
+Audi,A3,2015,Used,Hybrid,Sialkot,Dealer,Automatic,141370,65.06
+Audi,A3,2013,Used,Petrol,Faisalabad,Individual,Automatic,179253,40.17
+Audi,A3,2020,Used,Petrol,Faisalabad,Individual,Manual,52580,83.08
+Audi,A3,2013,Used,Petrol,Gujranwala,Individual,Manual,118625,41.41
+Audi,A3,2009,Used,Petrol,Hyderabad,Dealer,Automatic,234153,13.61
+Audi,A3,2008,Used,Hybrid,Rawalpindi,Dealer,Automatic,141569,21.41
+Audi,A3,2014,Used,Hybrid,Lahore,Dealer,Automatic,98224,64.93
+Audi,A3,2010,Used,Petrol,Islamabad,Showroom Certified,Manual,146468,25.6
+Audi,A3,2021,Used,Petrol,Quetta,Individual,Manual,68085,87.14
+Audi,A3,2025,Used,Petrol,Multan,Individual,Automatic,9243,120.54
+Audi,A3,2018,Used,Petrol,Rawalpindi,Individual,Automatic,60718,78.94
+Audi,A4,2016,Used,Petrol,Karachi,Individual,Automatic,123745,89.91
+Audi,A4,2023,Used,Petrol,Karachi,Showroom Certified,Automatic,24790,164.92
+Audi,A4,2020,Used,Petrol,Islamabad,Showroom Certified,Automatic,75505,134.46
+Audi,A4,2018,Used,Hybrid,Multan,Individual,Automatic,118681,117.65
+Audi,A4,2026,Used,Petrol,Lahore,Showroom Certified,Automatic,2000,193.79
+Audi,A4,2011,Used,Hybrid,Muzaffarabad,Individual,Automatic,147245,52.02
+Audi,A4,2019,Used,Petrol,Peshawar,Individual,Automatic,78683,116.48
+Audi,A4,2015,Used,Hybrid,Multan,Individual,Manual,158681,77.7
+Audi,A4,2009,Used,Hybrid,Faisalabad,Individual,Manual,193911,24.88
+Audi,A4,2018,Used,Petrol,Lahore,Showroom Certified,Manual,80563,108.37
+Audi,A4,2015,Used,Hybrid,Multan,Individual,Manual,132665,81.53
+Audi,A4,2008,Used,Hybrid,Rawalpindi,Individual,Automatic,143723,27.92
+Audi,A4,2012,Used,Petrol,Islamabad,Showroom Certified,Automatic,203518,50.88
+Audi,A4,2014,Used,Petrol,Hyderabad,Dealer,Automatic,111267,74.53
+Audi,A4,2014,Used,Petrol,Rawalpindi,Dealer,Manual,112043,67.72
+Audi,A4,2022,Used,Hybrid,Multan,Dealer,Automatic,36042,165.95
+Audi,A4,2023,Used,Hybrid,Sialkot,Individual,Automatic,33869,172.46
+Audi,A4,2021,Used,Petrol,Gujranwala,Individual,Manual,65957,122.87
+Audi,A6,2013,Used,Hybrid,Sialkot,Dealer,Automatic,122585,99.13
+Audi,A6,2023,Certified Pre-Owned,Hybrid,Islamabad,Individual,Automatic,13955,247.72
+Audi,A6,2024,Used,Hybrid,Peshawar,Showroom Certified,Automatic,20613,249.66
+Audi,A6,2023,Certified Pre-Owned,Petrol,Lahore,Individual,Automatic,43555,216.55
+Audi,A6,2026,New,Petrol,Multan,Showroom Certified,Manual,893,263.94
+Audi,A6,2019,Used,Hybrid,Hyderabad,Individual,Automatic,89063,170.68
+Audi,A6,2009,Used,Petrol,Hyderabad,Showroom Certified,Manual,244987,18.82
+Audi,A6,2012,Used,Hybrid,Islamabad,Dealer,Manual,132439,80.43
+Audi,A6,2026,Used,Petrol,Hyderabad,Dealer,Manual,2000,224.21
+Audi,A6,2026,Certified Pre-Owned,Hybrid,Peshawar,Dealer,Automatic,17374,282.96
+Audi,A6,2024,Used,Hybrid,Faisalabad,Showroom Certified,Manual,24877,230.22
+Audi,A6,2010,Used,Petrol,Faisalabad,Showroom Certified,Automatic,133112,54.32
+Audi,A6,2020,Used,Petrol,Sialkot,Individual,Automatic,76455,162.69
+Audi,A6,2021,Used,Hybrid,Islamabad,Dealer,Automatic,62044,208.65
+Audi,A6,2012,Used,Petrol,Karachi,Dealer,Manual,125792,71.2
+Audi,A6,2014,Used,Petrol,Islamabad,Individual,Manual,106707,91.37
+Audi,A6,2021,Used,Petrol,Islamabad,Individual,Manual,71736,165.49
+Audi,A6,2020,Used,Petrol,Lahore,Showroom Certified,Automatic,50610,180.11
+Audi,Q2,2023,Used,Petrol,Lahore,Showroom Certified,Automatic,24768,143.0
+Audi,Q2,2009,Used,Petrol,Muzaffarabad,Showroom Certified,Automatic,139847,29.51
+Audi,Q2,2016,Used,Hybrid,Muzaffarabad,Dealer,Automatic,144909,85.06
+Audi,Q2,2018,Used,Petrol,Quetta,Dealer,Automatic,119966,90.68
+Audi,Q2,2009,Used,Petrol,Lahore,Dealer,Automatic,251851,16.91
+Audi,Q2,2020,Used,Petrol,Muzaffarabad,Individual,Automatic,77634,107.97
+Audi,Q2,2016,Used,Petrol,Sialkot,Showroom Certified,Automatic,146329,76.6
+Audi,Q2,2023,Used,Petrol,Multan,Individual,Manual,37355,121.94
+Audi,Q2,2009,Used,Petrol,Sialkot,Individual,Manual,251123,11.05
+Audi,Q2,2020,Used,Petrol,Peshawar,Dealer,Automatic,78264,110.5
+Audi,Q2,2011,Used,Petrol,Rawalpindi,Showroom Certified,Manual,195106,30.75
+Audi,Q2,2024,Used,Petrol,Sialkot,Individual,Automatic,26772,139.09
+Audi,Q2,2025,Used,Petrol,Quetta,Showroom Certified,Automatic,14223,153.01
+Audi,Q2,2014,Used,Petrol,Peshawar,Showroom Certified,Automatic,105338,65.82
+Audi,Q2,2018,Used,Petrol,Hyderabad,Dealer,Automatic,114158,92.04
+Audi,Q2,2011,Used,Hybrid,Hyderabad,Dealer,Automatic,187366,43.41
+Audi,Q2,2026,Used,Hybrid,Hyderabad,Showroom Certified,Manual,2000,168.51
+Audi,Q2,2025,Used,Petrol,Faisalabad,Individual,Automatic,9250,147.3
+BMW,3 Series,2018,Used,Petrol,Karachi,Showroom Certified,Manual,104434,99.0
+BMW,3 Series,2018,Used,Petrol,Lahore,Showroom Certified,Automatic,117244,106.79
+BMW,3 Series,2020,Used,Petrol,Quetta,Individual,Automatic,89093,116.96
+BMW,3 Series,2026,New,Petrol,Sialkot,Dealer,Manual,809,186.26
+BMW,3 Series,2017,Used,Hybrid,Sialkot,Individual,Manual,124012,94.57
+BMW,3 Series,2012,Used,Petrol,Multan,Dealer,Manual,183441,42.22
+BMW,3 Series,2011,Used,Hybrid,Rawalpindi,Dealer,Manual,143263,46.82
+BMW,3 Series,2020,Used,Petrol,Hyderabad,Individual,Automatic,47646,122.97
+BMW,3 Series,2015,Used,Petrol,Sialkot,Showroom Certified,Automatic,140283,77.0
+BMW,3 Series,2013,Used,Hybrid,Peshawar,Showroom Certified,Automatic,194128,64.64
+BMW,3 Series,2019,Used,Hybrid,Gujranwala,Showroom Certified,Automatic,92279,128.53
+BMW,3 Series,2014,Used,Hybrid,Islamabad,Dealer,Automatic,153099,80.06
+BMW,3 Series,2026,Certified Pre-Owned,Hybrid,Islamabad,Showroom Certified,Manual,24927,197.04
+BMW,3 Series,2023,Certified Pre-Owned,Petrol,Hyderabad,Individual,Automatic,14491,156.51
+BMW,3 Series,2008,Used,Petrol,Islamabad,Dealer,Manual,183900,16.52
+BMW,3 Series,2021,Used,Petrol,Multan,Dealer,Automatic,43808,131.93
+BMW,3 Series,2009,Used,Petrol,Peshawar,Individual,Manual,142461,25.93
+BMW,3 Series,2020,Used,Petrol,Peshawar,Dealer,Automatic,56025,123.17
+BMW,5 Series,2013,Used,Hybrid,Quetta,Showroom Certified,Manual,161147,90.91
+BMW,5 Series,2022,Used,Petrol,Quetta,Dealer,Manual,49509,189.68
+BMW,5 Series,2011,Used,Petrol,Quetta,Showroom Certified,Automatic,125620,72.5
+BMW,5 Series,2015,Used,Hybrid,Hyderabad,Showroom Certified,Automatic,84399,140.29
+BMW,5 Series,2026,New,Hybrid,Muzaffarabad,Individual,Automatic,991,326.58
+BMW,5 Series,2010,Used,Petrol,Hyderabad,Individual,Automatic,205652,41.85
+BMW,5 Series,2025,Used,Petrol,Quetta,Individual,Automatic,7979,241.32
+BMW,5 Series,2013,Used,Hybrid,Karachi,Individual,Automatic,98019,111.23
+BMW,5 Series,2014,Used,Petrol,Faisalabad,Individual,Manual,148737,86.04
+BMW,5 Series,2011,Used,Petrol,Islamabad,Dealer,Manual,169441,58.38
+BMW,5 Series,2008,Used,Petrol,Faisalabad,Showroom Certified,Manual,168525,25.16
+BMW,5 Series,2012,Used,Petrol,Multan,Showroom Certified,Manual,165592,67.62
+BMW,5 Series,2014,Used,Petrol,Lahore,Individual,Automatic,151913,98.48
+BMW,5 Series,2014,Used,Petrol,Multan,Dealer,Manual,176168,83.34
+BMW,5 Series,2021,Certified Pre-Owned,Petrol,Quetta,Individual,Automatic,21709,205.77
+BMW,5 Series,2010,Used,Hybrid,Islamabad,Showroom Certified,Manual,233368,45.14
+BMW,5 Series,2016,Used,Petrol,Multan,Showroom Certified,Manual,149651,112.79
+BMW,5 Series,2024,Used,Petrol,Peshawar,Dealer,Automatic,21295,232.24
+BMW,X1,2015,Used,Petrol,Karachi,Showroom Certified,Manual,88895,87.01
+BMW,X1,2010,Used,Petrol,Multan,Dealer,Automatic,159522,37.95
+BMW,X1,2015,Used,Petrol,Rawalpindi,Dealer,Automatic,105075,88.56
+BMW,X1,2011,Used,Petrol,Sialkot,Individual,Manual,132269,44.49
+BMW,X1,2026,Used,Petrol,Multan,Dealer,Automatic,2000,191.52
+BMW,X1,2025,Used,Petrol,Lahore,Showroom Certified,Automatic,10519,192.16
+BMW,X1,2012,Used,Petrol,Muzaffarabad,Showroom Certified,Automatic,174044,54.22
+BMW,X1,2019,Used,Petrol,Muzaffarabad,Dealer,Manual,89643,113.05
+BMW,X1,2013,Used,Petrol,Gujranwala,Dealer,Automatic,140298,65.61
+BMW,X1,2021,Used,Petrol,Quetta,Individual,Automatic,64442,140.6
+BMW,X1,2021,Used,Petrol,Hyderabad,Individual,Automatic,69196,139.94
+BMW,X1,2013,Used,Petrol,Faisalabad,Showroom Certified,Manual,153593,60.57
+BMW,X1,2008,Used,Hybrid,Gujranwala,Showroom Certified,Manual,264892,9.46
+BMW,X1,2023,Used,Petrol,Lahore,Showroom Certified,Automatic,44953,169.33
+BMW,X1,2008,Used,Petrol,Hyderabad,Showroom Certified,Automatic,231411,14.36
+BMW,X1,2024,Used,Hybrid,Quetta,Showroom Certified,Automatic,15635,199.9
+BMW,X1,2013,Used,Petrol,Multan,Individual,Manual,104824,62.97
+BMW,X1,2020,Used,Petrol,Quetta,Individual,Automatic,52671,133.87
+Mercedes-Benz,C-Class,2011,Used,Hybrid,Faisalabad,Individual,Automatic,145132,59.44
+Mercedes-Benz,C-Class,2026,Used,Petrol,Muzaffarabad,Dealer,Automatic,2000,207.94
+Mercedes-Benz,C-Class,2008,Used,Petrol,Multan,Individual,Automatic,218096,13.35
+Mercedes-Benz,C-Class,2013,Used,Petrol,Peshawar,Dealer,Automatic,136701,71.72
+Mercedes-Benz,C-Class,2024,Used,Petrol,Lahore,Individual,Automatic,17305,191.33
+Mercedes-Benz,C-Class,2016,Used,Hybrid,Faisalabad,Dealer,Automatic,91957,120.21
+Mercedes-Benz,C-Class,2013,Used,Petrol,Sialkot,Showroom Certified,Automatic,149801,73.11
+Mercedes-Benz,C-Class,2013,Used,Hybrid,Multan,Showroom Certified,Automatic,111137,88.75
+Mercedes-Benz,C-Class,2014,Used,Petrol,Peshawar,Showroom Certified,Automatic,115640,86.14
+Mercedes-Benz,C-Class,2009,Used,Petrol,Quetta,Dealer,Automatic,147939,34.04
+Mercedes-Benz,C-Class,2023,Used,Petrol,Peshawar,Showroom Certified,Automatic,40495,180.5
+Mercedes-Benz,C-Class,2020,Used,Petrol,Islamabad,Individual,Automatic,50913,149.12
+Mercedes-Benz,C-Class,2008,Used,Petrol,Quetta,Dealer,Automatic,238596,12.24
+Mercedes-Benz,C-Class,2008,Used,Petrol,Sialkot,Individual,Automatic,193634,18.83
+Mercedes-Benz,C-Class,2015,Used,Petrol,Faisalabad,Individual,Automatic,133453,89.53
+Mercedes-Benz,C-Class,2015,Used,Hybrid,Sialkot,Showroom Certified,Automatic,137472,106.64
+Mercedes-Benz,C-Class,2011,Used,Petrol,Muzaffarabad,Showroom Certified,Automatic,191378,48.13
+Mercedes-Benz,C-Class,2015,Used,Hybrid,Faisalabad,Individual,Automatic,92438,108.88
+Mercedes-Benz,E-Class,2021,Certified Pre-Owned,Petrol,Peshawar,Dealer,Automatic,18083,238.15
+Mercedes-Benz,E-Class,2015,Used,Hybrid,Lahore,Showroom Certified,Automatic,100796,161.19
+Mercedes-Benz,E-Class,2009,Used,Petrol,Faisalabad,Dealer,Automatic,166296,45.59
+Mercedes-Benz,E-Class,2015,Used,Petrol,Lahore,Individual,Automatic,108886,132.77
+Mercedes-Benz,E-Class,2018,Used,Hybrid,Muzaffarabad,Individual,Automatic,72718,196.24
+Mercedes-Benz,E-Class,2016,Used,Petrol,Faisalabad,Individual,Automatic,146124,132.78
+Mercedes-Benz,E-Class,2008,Used,Petrol,Multan,Showroom Certified,Automatic,227199,21.83
+Mercedes-Benz,E-Class,2026,Used,Petrol,Peshawar,Individual,Manual,2000,266.51
+Mercedes-Benz,E-Class,2012,Used,Petrol,Muzaffarabad,Showroom Certified,Automatic,171103,84.73
+Mercedes-Benz,E-Class,2014,Used,Petrol,Gujranwala,Showroom Certified,Automatic,153419,112.86
+Mercedes-Benz,E-Class,2023,Used,Petrol,Islamabad,Individual,Automatic,27044,252.06
+Mercedes-Benz,E-Class,2016,Used,Petrol,Sialkot,Showroom Certified,Automatic,141868,141.74
+Mercedes-Benz,E-Class,2021,Certified Pre-Owned,Petrol,Muzaffarabad,Dealer,Automatic,32459,235.55
+Mercedes-Benz,E-Class,2012,Used,Petrol,Rawalpindi,Showroom Certified,Manual,135413,83.34
+Mercedes-Benz,E-Class,2023,Used,Petrol,Sialkot,Showroom Certified,Automatic,42080,251.33
+Mercedes-Benz,E-Class,2020,Used,Petrol,Islamabad,Individual,Automatic,63038,205.92
+Mercedes-Benz,E-Class,2014,Used,Petrol,Sialkot,Showroom Certified,Manual,143290,105.09
+Mercedes-Benz,E-Class,2024,Certified Pre-Owned,Petrol,Faisalabad,Showroom Certified,Manual,19439,260.63

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoPulse Pakistan — AI Car Valuation & Mileage Estimator</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="logo">AutoPulse<span>PK</span></div>
+      <span class="nav-tag">AI Market Valuation Engine</span>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-overlay">
+      <span class="badge">18+ Brands • 65+ Models • Live AI Pricing</span>
+      <h1>Smart Car Price & Mileage Estimator</h1>
+      <p>Get instant, data-backed market valuations in PKR Lakhs, fair price brackets, and fuel efficiency insights across Pakistan.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card form-card">
+      <div class="card-header">
+        <h2>Vehicle Specifications</h2>
+        <span class="sub-hint">Select all parameters for accurate valuation</span>
+      </div>
+      <form id="predictForm">
+        <div class="grid">
+          <div class="field">
+            <label for="brand">Car Brand</label>
+            <select id="brand" required></select>
+          </div>
+          <div class="field">
+            <label for="model">Car Model</label>
+            <select id="model" required></select>
+          </div>
+          <div class="field">
+            <label for="year">Manufacturing Year</label>
+            <input type="number" id="year" min="1995" max="2026" value="2022" required />
+          </div>
+          <div class="field">
+            <label for="condition">Condition</label>
+            <select id="condition" required></select>
+          </div>
+          <div class="field">
+            <label for="fuel_type">Fuel Type</label>
+            <select id="fuel_type" required></select>
+          </div>
+          <div class="field">
+            <label for="registered_city">Registered City</label>
+            <select id="registered_city" required></select>
+          </div>
+          <div class="field">
+            <label for="seller_type">Sale / Seller Type</label>
+            <select id="seller_type" required></select>
+          </div>
+          <div class="field">
+            <label for="transmission">Transmission</label>
+            <select id="transmission" required></select>
+          </div>
+          <div class="field">
+            <label for="mileage">Driven Mileage (KM)</label>
+            <input type="number" id="mileage" min="0" max="600000" value="38000" required />
+          </div>
+        </div>
+        <button type="submit" class="btn-primary" id="submitBtn">Calculate Estimated Value</button>
+      </form>
+    </section>
+
+    <section id="resultCard" class="card result-card hidden">
+      <div class="card-header">
+        <h2>Valuation & Diagnostics Report</h2>
+        <span id="vehicleSummary" class="summary-pill"></span>
+      </div>
+
+      <div class="price-banner">
+        <span class="banner-label">Estimated Market Value</span>
+        <div class="banner-price" id="priceOut">PKR -- Lakhs</div>
+        <div class="banner-range" id="rangeOut">Fair Market Range: PKR -- to -- Lakhs</div>
+      </div>
+
+      <div class="metrics">
+        <div class="metric-box">
+          <span class="label">Est. Fuel Average</span>
+          <strong id="mileageOut">--</strong>
+        </div>
+        <div class="metric-box">
+          <span class="label">Condition Score</span>
+          <strong id="conditionOut">--</strong>
+        </div>
+        <div class="metric-box">
+          <span class="label">Market Demand</span>
+          <strong id="demandOut">--</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>AutoPulse Pakistan • Powered by Scikit-Learn & FastAPI</p>
+  </footer>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
